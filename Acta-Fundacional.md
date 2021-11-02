@@ -14,7 +14,7 @@
 [optional footer(s)]
 ```
 
-### type
+### Type
 - fix: a commit of the type fix patches a bug in your codebase
 - feat: a commit of the type feat introduces a new feature to the codebase
 - wip: a commit of the type wip is still in progress, which means that is a part of a bigger fix or feat
@@ -23,7 +23,7 @@
 - style: a commit of type style is adding styles to some part of the frontend
 - refactor: a commit of type refactor is refactoring code
 
-## branching strategy
+## Branching strategy
 
 ![gitflow](https://wac-cdn.atlassian.com/dam/jcr:cc0b526e-adb7-4d45-874e-9bcea9898b4a/04%20Hotfix%20branches.svg?cdnVersion=62)
 
