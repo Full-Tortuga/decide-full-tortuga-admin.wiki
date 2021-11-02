@@ -34,7 +34,7 @@ A la hora de presentar un conflicto se definirán:
 - problema
 - posible responsable del problema
 
-## ejemplos
+## Ejemplos
 | Conflicto | Resolución |
 | --- | --- |
 | grupo - falta de implicación - integrante x | conversación amistosa, si persiste se votará democrática-mente cuanto debe bajar su factor de implicación |
