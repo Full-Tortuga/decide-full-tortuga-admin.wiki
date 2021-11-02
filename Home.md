@@ -1,5 +1,5 @@
 # decide-full-tortuga-1
-- _grupo_: 1
+- _grupo teórico_: 3
 - _Curso escolar_: 2021/2022
 - _Asignatura_: Evolución y gestión de la configuración
 
