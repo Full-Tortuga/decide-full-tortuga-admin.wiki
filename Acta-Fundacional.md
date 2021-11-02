@@ -19,6 +19,9 @@
 - feat: a commit of the type feat introduces a new feature to the codebase
 - wip: a commit of the type wip is still in progress, which means that is a part of a bigger fix or feat
 - test: a commit of type test introduces a new test suite o test case to the codebase
+- ci: a commit of type ci is adding configuration or integration functionality
+- style: a commit of type style is adding styles to some part of the frontend
+- refactor: a commit of type refactor is refactoring code
 
 ## branching strategy
 
