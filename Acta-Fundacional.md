@@ -1,11 +1,11 @@
-# workflow
+# Workflow
 
-## issue templates
+## Issue templates
 - [tarea](https://github.com/Full-Tortuga/decide-full-tortuga-admin/issues/new?assignees=&labels=bug&template=bug_report.md&title=BUG%3A+)
 - [bug](https://github.com/Full-Tortuga/decide-full-tortuga-admin/issues/new?assignees=&labels=bug&template=bug_report.md&title=BUG%3A+)
 - [doc](https://github.com/Full-Tortuga/decide-full-tortuga-admin/issues/new?assignees=&labels=documentation&template=document.md&title=DOC%3A+)
 
-## commit standard
+## Commit standard
 ```md
 #task - <type>: <description>
 
