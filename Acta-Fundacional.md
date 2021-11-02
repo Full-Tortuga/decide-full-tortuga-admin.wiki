@@ -7,12 +7,18 @@
 
 ## commit standard
 ```md
-<type>[optional scope]: <description>
+#task - <type>: <description>
 
 [optional body]
 
 [optional footer(s)]
 ```
+
+### type
+- fix: a commit of the type fix patches a bug in your codebase
+- feat: a commit of the type feat introduces a new feature to the codebase
+- wip: a commit of the type wip is still in progress, which means that is a part of a bigger fix or feat
+- test: a commit of type test introduces a new test suite o test case to the codebase
 
 ## ramificación
 
