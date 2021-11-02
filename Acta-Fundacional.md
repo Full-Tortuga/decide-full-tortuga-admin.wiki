@@ -37,5 +37,6 @@ A la hora de presentar un conflicto se definirán:
 ## ejemplos
 | Conflicto | Resolución |
 | --- | --- |
-| grupo - falta de implicación - integrante x | conversación amistosa, si persiste se votará democráticamente cuanto debe bajar su factor de implicación |
-
+| grupo - falta de implicación - integrante x | conversación amistosa, si persiste se votará democrática-mente cuanto debe bajar su factor de implicación |
+| grupo - discusiones personales | reunión de mediación por parte de un tercero, si el problema persiste y afecta al correcto desarrollo del proyecto se comunicara al coordinador|
+| grupo - discrepancias sobre resoluciones | se reunirán los miembros del grupo para exponer y votar por mayoría la mejor solución |
