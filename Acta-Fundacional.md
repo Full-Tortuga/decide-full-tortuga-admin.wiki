@@ -20,7 +20,7 @@
 - wip: a commit of the type wip is still in progress, which means that is a part of a bigger fix or feat
 - test: a commit of type test introduces a new test suite o test case to the codebase
 
-## ramificación
+## branching strategy
 
 ![gitflow](https://wac-cdn.atlassian.com/dam/jcr:cc0b526e-adb7-4d45-874e-9bcea9898b4a/04%20Hotfix%20branches.svg?cdnVersion=62)
 
