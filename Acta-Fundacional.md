@@ -16,3 +16,16 @@
 ## ramificación
 
 ![gitflow](https://wac-cdn.atlassian.com/dam/jcr:cc0b526e-adb7-4d45-874e-9bcea9898b4a/04%20Hotfix%20branches.svg?cdnVersion=62)
+
+# resolución de conflictos
+Todos los conflictos serán tratados democráticamente y se expondrán y debatirán entre todos los miembros del equipo.
+A la hora de presentar un conflicto se definirán:
+- afectado
+- problema
+- posible responsable del problema
+
+## ejemplos
+| Conflicto | Resolución |
+| --- | --- |
+| grupo - falta de implicación - integrante x | conversación amistosa, si persiste se votará democráticamente cuanto debe bajar su factor de implicación |
+
