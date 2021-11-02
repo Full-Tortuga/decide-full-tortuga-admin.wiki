@@ -25,11 +25,11 @@
 
 ## Kanban
  Se usara Kanban para la gestión de los sprints, se dividirá en 5 columnas:
--Backlog: Tareas sin milestone asignadas, sin realizar 
--ToDo: Tareas asignadas a la milestone en curso y normalmente a un desarrolador
--InProgress: Tareas en progreso de ser finalizadas por un desarrollador
--Review: Tareas finalizadas esperando a ser validadas por otro desarrollador mediante peer review 
--Done: Tareas finalizadas, mergueadas a develop  y revisidas.
+- Backlog: Tareas sin milestone asignadas, sin realizar 
+- ToDo: Tareas asignadas a la milestone en curso y normalmente a un desarrolador
+- InProgress: Tareas en progreso de ser finalizadas por un desarrollador
+- Review: Tareas finalizadas esperando a ser validadas por otro desarrollador mediante peer review 
+- Done: Tareas finalizadas, mergueadas a develop  y revisidas.
 
 ## Branching strategy
 
