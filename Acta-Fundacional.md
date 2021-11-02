@@ -8,3 +8,11 @@
 - [bug](https://github.com/Full-Tortuga/decide-full-tortuga-admin/issues/new?assignees=&labels=bug&template=bug_report.md&title=BUG%3A+)
 - [doc](https://github.com/Full-Tortuga/decide-full-tortuga-admin/issues/new?assignees=&labels=documentation&template=document.md&title=DOC%3A+)
 
+## commit standard
+`md
+<type>[optional scope]: <description>
+
+[optional body]
+
+[optional footer(s)]
+`
