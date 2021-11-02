@@ -16,4 +16,5 @@
 
 # Enlaces de interés:
 - [repositorio](https://github.com/Full-Tortuga/decide-full-tortuga-admin)
+- [acta fundacional](https://github.com/Full-Tortuga/decide-full-tortuga-admin/wiki/Acta-Fundacional)
 - sistema desplegado
