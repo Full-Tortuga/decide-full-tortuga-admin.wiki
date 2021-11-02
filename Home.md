@@ -7,12 +7,12 @@
 
 | Miembro |	Implicación |
 | --- | --- |
-| Apellidos, nombre |	[1-10] |
-| Apellidos, nombre |	[1-10] |
-| Apellidos, nombre |	[1-10] |
-| Apellidos, nombre |	[1-10] |
-| Apellidos, nombre |	[1-10] |
-| Apellidos, nombre |	[1-10] |
+|  Alonso Martín, Fernando       |	10 |
+| Alonso Pontiga, Pedro          |	10 |
+| Alonso Rocha, José Luis        |	10 |
+| Beltrán Álvarez, Beatriz María |	10 |
+| Montiel Nieves, José           |	10 |
+| Rabasco Ledesma, Fernando      |	10 |
 
 # Enlaces de interés:
 - [repositorio](https://github.com/Full-Tortuga/decide-full-tortuga-admin)
