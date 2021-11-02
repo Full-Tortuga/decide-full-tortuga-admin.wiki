@@ -23,6 +23,14 @@
 - style: a commit of type style is adding styles to some part of the frontend
 - refactor: a commit of type refactor is refactoring code
 
+## Kanban
+ Se usara Kanban para la gestión de los sprints, se dividirá en 5 columnas:
+-Backlog: Tareas sin milestone asignadas, sin realizar 
+-ToDo: Tareas asignadas a la milestone en curso y normalmente a un desarrolador
+-InProgress: Tareas en progreso de ser finalizadas por un desarrollador
+-Review: Tareas finalizadas esperando a ser validadas por otro desarrollador mediante peer review 
+-Done: Tareas finalizadas, mergueadas a develop  y revisidas.
+
 ## Branching strategy
 
 ![gitflow](https://wac-cdn.atlassian.com/dam/jcr:cc0b526e-adb7-4d45-874e-9bcea9898b4a/04%20Hotfix%20branches.svg?cdnVersion=62)
