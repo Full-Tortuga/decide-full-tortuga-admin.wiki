@@ -96,46 +96,13 @@ Habrá que cambiar los ficheros de configuración local_settings.py y settings.p
 
 Una vez realizado lo anterior, y encendida la base de datos, es necesario instalar las dependencias del proyecto que están en el fichero requirements.txt.
 
-`pip install -r requirements.txt`
-
-Para configurar e iniciar el cliente LDAP debemos seguir los siguientes pasos:
-- Iniciar el servidor LDAP desde docker: `docker run -p 389:389 \ -d carvilgar1us/decideldap`
-- Para verificar que el contenedor está corriendo correctamente el servicio sldap: `ldapsearch -x -b "dc=decide, dc=org" -H ldap://:389`
-
-- Lo siguiente será añadir objetos a la organización: `sudo su -` y `vim basedn.ldif`
-
-- Se copiará lo siguiente en el fichero que se ha creado anteriormente:
-`dn: ou=people,dc=decide,dc=org objectClass: organizationalUnit ou: people`
-
-`dn: ou=groups,dc=decide,dc=org objectClass: organizationalUnit ou: groups`
-
-- Luego de ello se deberá ejecutar el siguiente comando:
-`ldapadd -x -D cn=admin,dc=decide,dc=org -W -f basedn.ldif`
-
-- Se debería obtener la siguiente respuesta:
-`adding new entry "ou=people,dc=decide,dc=org" adding new entry "ou=groups,dc=decide,dc=org"`
-
-- Para añadir usuarios genere una contraseña mediante el comando y cópiela en el portapapeles, la necesitará para el siguiente paso:
-`slappasswd`
-
-- Procesa a crear un fichero con la siguiente información y recuerde copiar la contraseña que generó en el paso anterior en userPassword:
-`vim ldapusers.ldif`
-
-- Se copiará lo siguiente en el fichero creado antes:
-`dn: uid=foobar,ou=people,dc=decide,dc=org objectClass: inetOrgPerson objectClass: posixAccount objectClass: shadowAccount cn: foo sn: bar mail: foobar@gmail.com userPassword: {SSHA}Zn4/E5f+Ork7WZF/alrpMuHHGufC3x0k loginShell: /bin/bash uidNumber: 2000 gidNumber: 2000 homeDirectory: /home/foobar` y
-`dn: cn=foobar,ou=groups,dc=decide,dc=org objectClass: posixGroup cn: foobar gidNumber: 2000 memberUid: foobar`
-
-- Ejecutar la siguiente instrucción:
-`ldapadd -x -D cn=admin,dc=decide,dc=org -W -f ldapusers.ldif`
-
-- Si se obtiene lo siguiente, siginificará que se ha realizado correctamente la configuración previa:
-`adding new entry "uid=foobar,ou=people,dc=decide,dc=org" adding new entry "cn=foobar,ou=groups,dc=decide,dc=org"`
+`pip install -r requirements.txt` 
 
 ***
 Para poder desplegar el sistema en local (opción utilizada durante el desarrollo), tenemos que seguir todos los pasos anteriores y, además, los siguientes pasos:
 ***
 
-- Con la base de datos, el entorno virtual y el servicio ldap iniciados, realizamos las siguientes instrucciones:
+- Con la base de datos y el entorno virtual iniciados, realizamos las siguientes instrucciones:
 `python ./manage.py makemigrations`
 
 `python ./mange.py migrate`
@@ -153,6 +120,59 @@ Accedemos a la URL que hemos configurado en local_setting y settings y podremos 
 
 También podemos desplegar el sistema mediante una imagen Docker, para ello dejaremos un documenta adjuntado para no saturar la Wiki.
 ## Ejercicio de propuesta de cambio
+Se nos presenta el siguiente cambio:
+
+“Una vez se registre una votación, quiero que la tabla de votaciones muestre una columna donde diga cuantos personas han votado”
+
+Actualmente, cuando una votación es registrada, iniciada y votada en nuestro sistema la tabla de votaciones muestra únicamente XXXX.
+
+Para la propuesta del cambio se debería crear una issue con un título y la descripción correspondiente a la modificación.
+
+Para ello nos dirigimos al menú superior de nuestro repositorio en www.github.com y clicamos en la opción “Issues”.
+
+Ahora debemos pulsar el botón “New issue”. Este nos abre un formulario a rellenar con el título y la descripción.
+
+En el menú de la derecha podremos asignar la issue a miembros del equipo, etiquetar la issue según prioridad o tipo (bug, feat, document, etc.), ligarla a nuestro proyecto y tras originarla en “Submit new issue”.
+
+Una vez abierta la issue, se trataría de cerrarla. Para ello, antes de todo, abrimos la terminal y nos situamos en la carpeta de nuestro proyecto (suponemos que lo tenemos correctamente funcionando en nuestro equipo local). Comprobaremos que estamos “al día” y que los cambios que realicemos se harán en la última versión existente del proyecto.
+
+Tras esto, para no comprometer el funcionamiento de la rama principal, se creará una rama nueva en la que se harán todos los cambios oportunos y los commits que se consideren necesarios.
+
+
+Con el comando git checkout -b cambio generaremos una nueva rama llamada “cambio” y al mismo tiempo estamos moviéndonos a esta (para enviar nuestra rama local al servidor, deberemos hacer git push origin task).
+
+Una vez en la rama, generaremos todos los cambios pertinentes y cuando queramos subirlos a la rama en remoto tendremos que hacer lo siguiente.
+
+2.1. Tras hacer los cambios, los comprobamos git status esto nos dirá los archivos modificados, nuevos y borrados.
+
+2.2. Podremos añadir archivos al commit con git add <file> o descartar los cambios realizados en el directorio de trabajo con git restore <file>.
+
+2.3. Una vez que hayamos añadido todos los archivos que queremos en el commit, escribimos git commit -m “Mensaje del commit” y ya solo quedaría hacer git push para que la rama en remoto esté actualizada.
+
+Cuando se crea terminada la tarea se procederá a mergear la rama master en la creada para resolver posibles conflictos entre ellas antes de hacer la pull request.
+
+3.1. La rama master ha podido seguir actualizándose mientras se realizaba la tarea, por lo que tendremos que repetir los pasos ya mencionados (git checkout master → git pull).
+
+3.2. Una vez actualizada volveremos a nuestra rama (git checkout task) y efectuaremos el merge con git merge master.
+
+3.3. Esta última operación puede dar lugar a conflictos como ya se ha dicho, si eso sucede, la operación se abortará y se le dirá que debe resolverlos.
+
+ 3.3.1. Si hay conflictos, podemos resolverlos en nuestro entorno de desarrollo como podría ser VS Code. Al abrir el proyecto, nos mostrará los archivos con conflictos y nos dará la opción de conservar los cambios de nuestra rama, los de master o una combinación de ambos.
+
+ 3.3.2. Tras resolver los conflictos se tendrá que hacer de nuevo un commit con los nuevos cambios y un push de la misma forma que se explicó anteriormente.
+3.4. Si no hubiera conflictos simplemente se haría git push tras el merge.
+
+Ya tenemos nuestra rama actualizada con los cambios de master, ¿cómo hacemos ahora para que esté en la rama principal y todo el mundo tenga acceso al cambio propuesto?
+
+Para ello se crea una pull request de la siguiente forma:
+
+En el menú superior de nuestro repositorio de Github, a la derecha de “Issues”, se encuentra “Pull requests”, ahí dentro podremos pulsar en “New pull request”.
+
+En esa ventana le daremos a “Create pull request” con la rama que nos interesa y podremos rellenar datos como los anteriores mencionados en la creación de la issue y asignar la tarea de tal manera que cuando se mergee la pull request, se cerrará su correspondiente issue automáticamente.
+
+Una vez creada, se ejecutarán las actions especificadas en el proyecto y si se ejecutan bien y un miembro del equipo la aprueba, el mergeo se desbloqueará.
+
+Puede darse el caso de que antes de mergearse, algún miembro del equipo pida que se realicen más cambios en la rama o bien que no pase los checks de las actions. En esos casos se deberán solucionar los asuntos en la rama de nuevo y volver a repetir el proceso de mergeo.
 ## Conclusiones y trabajo futuro
 - Durante la realización de este trabajo hemos aprendido a adaptarnos a un entorno de trabajo nuevo formando un proyecto grupal amplio subdividido en 4 equipos de 6 personas con un framework nuevo, Django. Debido a que nos encontramos en un trabajo grupal con más miembros, hemos aprendido a subdividirnos mejor las tareas y a mejorar la comunicación.
 
