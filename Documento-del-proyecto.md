@@ -17,32 +17,34 @@
 # Enlaces de interés:
 - [Repositorio general](https://github.com/Full-Tortuga/decide-full-tortuga)
 - [Repositorio decide-full-tortuga-1](https://github.com/Full-Tortuga/decide-full-tortuga-admin)
+- [Aplicación desplegada en Heroku](https://github.com/Full-Tortuga/decide-full-tortuga) Debe añadirse
 - [Acta fundacional](https://github.com/Full-Tortuga/decide-full-tortuga-admin/wiki/Acta-Fundacional)
 - [Diario del equipo](https://github.com/Full-Tortuga/decide-full-tortuga-admin/wiki/Diario-del-equipo)
 
 # Apartados del documento
 ## Indicadores del proyecto
-| Miembro |	Horas |		Commits | 	Loc | 	Issues | 	Incremento |
+| Miembro |	Horas |		Commits | 	Loc | 	Tests | Issues | Incremento |
 | --- | --- |--- |--- |--- |--- |
-|  Alonso Martín, Fernando       |	10 | XX| XX | XX | XX |
-| Alonso Pontiga, Pedro          |	10 | XX| XX | XX | XX |
-| Alonso Rocha, José Luis        |	10 | XX| XX | XX | XX |
-| Beltrán Álvarez, Beatriz María |	10 | XX| XX | XX | XX |
-| Montiel Nieves, José           |	10 | XX| XX | XX | XX |
-| Rabasco Ledesma, Fernando      |	10 | XX| XX | XX | XX |
-| TOTAL                          |	10 | XX| XX | XX | XX |
+| Alonso Martín, Fernando        |	10 | XX| XX | 11 | 6 | XX |
+| Alonso Pontiga, Pedro          |	10 | XX| XX | 16 | XX | XX |
+| Alonso Rocha, José Luis        |	10 | XX| XX | 7 | XX | XX |
+| Beltrán Álvarez, Beatriz María |	10 | XX| XX | 6 | XX | XX |
+| Montiel Nieves, José           |	10 | XX| XX | 20 | XX | XX |
+| Rabasco Ledesma, Fernando      |	10 | XX| XX | 6 | XX | XX |
+| TOTAL                          |	10 | XX| XX | 51 | XX | XX |
 
 ## Integración con otros equipos 
-- [decide-full-tortuga-2](): --
-- [decide-full-tortuga-3](): --
+- [decide-full-tortuga-2](https://github.com/Full-Tortuga/decide-full-tortuga-visualizacion): el grupo 2 se encargó del módulo de visualización y además se encargó de la creación de nuevos tipos de votaciones (de preferencia, binarias, etc.). Estos cambios no han sido integrados en nuestro proyecto. 
+- [decide-full-tortuga-3](https://github.com/Full-Tortuga/decide-full-tortuga-autenticacion): el grupo 3 decidió cambiar el método de registro de los usuarios, con un registro LDAP debido a la facilidad y seguridad de dicha implementación. Se ha incluido en nuestro repositorio pero no se ha integrado, habiéndose realizado incluso una incidencia.
 - [decide-full-tortuga-4](https://github.com/Full-Tortuga/decide-full-tortuga-almacenamiento): el grupo 4 decidió cambiar la base de datos de Decide a MongoDB, por ello para lograr una mejor cohesión entre los trabajos decidimos integrar dicho cambio, esto se puede encontrar en los ficheros principales de nuestro repositorio donde vemos que hemos incluido MongoDB, además de en el backend de la aplicación donde realizamos todo tipo de operaciones CRUD con la nueva base de datos MongoDB.
 
 ## Resumen ejecutivo
 Nuestro trabajo se ha centrado en mejorar la parte de administración de votos del sistema de votación creado en Decide, hemos mejorado este sistema de la siguiente forma:
 
-    1. En primer lugar hemos rediseñado el panel de administración utilizando la tecnología de React, haciéndolo más agradable e intuitivo, cambiando así el XXX para registrar una votación. 
+    1. En primer lugar hemos rediseñado el panel de administración utilizando la tecnología de React, haciéndolo más agradable e intuitivo, cambiando así la ruta a seguir para registrar una votación o un usuario. 
     2. También se ha implementado una API REST, donde se realizan las llamadas desde el frontend al backend para obtener, guardar, editar o eliminar los distintos objetos.
     3. En el panel de administración se han habilitado las opciones de gestionar usuarios (crear, editar, eliminar, hacer staff, etc.) y votaciones simples (crear, editar, eliminar, comenzar, pausar y recuento de votos).
+    4. En el panel de administración se ha implementado un dashboard donde podremos visualizar el estado de las operaciones que hemos ido realizando como administrador, desde los usuarios creados, los que son administradores y los que no; hasta el estado de las votaciones (comenzadas, paradas y recontadas), esto mejoraría considerablemente a la anterior forma de visualizar estos datos.
 
 Para llevar a cabo el seguimiento y control del proyecto se ha usado la herramienta Github donde en el tablero Kanban se definían las tareas y se podía seguir el flujo de trabajo de cada tarea en 5 estados distintos: Backlog, To do, In progress, Review y Done. Estas tareas deben tener asignadas unas etiquetas que se definieron al principio del proyecto, también deben tener asignados uno o varios miembros del grupo de proyecto que se encargarían de realizar dicha tarea. Para las tareas que se encontraban en Review se realizaba una Pull Request que era comprobada por uno o varios miembros del grupo y se mergeaba a la rama develop. Para el desarrollo del código se ha utilizado la herramienta de Visual Studio Code. 
 
@@ -50,9 +52,9 @@ Además, siguiendo la plantilla acordada para los commits, se acordaron diferent
 
 - fix: un commit del tipo fix parchea un bug en el código
 - feat: un commmit del tipo feat introduce una nueva funcionalidad al código
-- wip: un commit del tipo wip significa que está todavia en proceso, ya que puede ser parte de una tarea o arreglo más grande
-- test: un commit del tipo tests introduce una nueava suite de tests o casos al código
-- ci: un commit de tipo ci es para añadir configuraciones o funcionalidades intregadas
+- wip: un commit del tipo wip significa que está todavía en proceso, ya que puede ser parte de una tarea o arreglo más grande
+- test: un commit del tipo tests introduce una nueva suite de tests o casos al código
+- ci: un commit de tipo ci es para añadir configuraciones o funcionalidades integradas
 - style: un commit de tipo style es para añadir estilos a alguna parte del frontend
 - refactor: un commit de tipo refactor es para refactorización de código
 
@@ -66,41 +68,97 @@ Para la gestión de cambios o incidencias, dependiendo del tipo se manejaba de u
 En cuanto a la comunicación del grupo, se han utilizado dos medios de comunicación: Whatsapp y Discord. En Whatsapp normalmente se acordaban las horas para las reuniones grupales y se avisaba de que se habían terminado funcionalidades o preguntar dudas. En Discord se revisaban las Pull Request, se realizaban documentos y se realizaban las reuniones.
 
 ## Descripción del sistema
+En esta sección se describirá el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto.
+
+### Diseño del sistema
+#### Diseño de navegabilidad del sistema
+Se han desarrollado cinco pantallas o vistas por parte del equipo de trabajo. La primera vista, se corresponde con la página de logueo, donde si eres admin de la aplicación podrás loguearte, esta vista ha sido desarrollada mediante React y la librería de Mui. Esta vista es accesible desde el endpoint http://localhost:8000/administration. Esta vista también contiene los enlaces:
+
+A partir de la primera vista, todas tienen una serie de componentes comunes, entre ellos la opción de desloguearse y un menú de navegabilidad entre las distintas opciones que se ofrecen al administrador, ambos realizados con React y junto con al librería de Mui.
+
+La segunda vista, es la vista de "Home" donde una vez logueado accederemos y podremos ver un dashboard de las distintas opciones que luego podrá llevar a cabo el administrador (votaciones iniciadas, votaciones en progreso, votaciones recontadas, etc.). Esta vista ha sido desarrollada utilizando el framework de React junto con la librería de Mui.
+
+La tercera vista, es la vista de error 404 a la cual podremos acceder si sucediese cualquier error de navegabilidad o similares. Ha sido desarrollada también con React y la librería de Mui.
+ 
+Además la cuarta y la quinta vista comparten un componente similar, que es una barra de opciones en las que se reflejarán las distintas operaciones que se pueden realizar dependiendo del objeto que estemos tratando y de las condiciones del mismo.
+
+La cuarta vista, es la vista de gestión de usuarios donde una vez logueados como administrador podremos acceder, aquí el admin podrá realizar todo tipo de operaciones CRUD con los usuarios, desde crear nuevos usuarios hasta editarlos, eliminarlos e incluso darle características especiales como poder ser staff  o activo en la aplicación. Esta vista ha sido desarrollada utilizando el framework de React junto con la librería de Mui.
+
+La quinta y última vista, es la vista de gestión de votaciones donde una vez logueados como administrador podremos acceder, aquí el admin podrá realizar todo tipo de operaciones CRUD con las votaciones, desde crear nuevos votaciones hasta editarlos, eliminarlos e incluso inciar, parar y emepezar el conteo de una votación. Esta vista ha sido desarrollada utilizando el framework de React junto con la librería de Mui.
+
+Subsistemas
+No se ha requerido implementar ningún nuevo subsistema para los incrementos que se han realizado en este proyecto.
+
+###Cambios del proyecto
+A continuación enumeraremos los cambios sustanciales efectuados en el proyecto
+
+    1. Rediseño del panel de administración: se ha rediseñado el panel de administración utilizando la tecnología de React y la librería de Mui, haciéndolo más agradable e intuitivo. 
+    2. Implementación de una API REST: también se ha implementado una API REST, donde se realizan las llamadas desde el frontend al backend para obtener, guardar, editar o eliminar los distintos objetos.
+    3. Rediseño en la ruta a seguir para crear una votación: se ha rediseñado y factorizado el método de creación, edición y eliminación de una votación, haciendolo más sencillo e intuivo, ya que con un par de clicks desde la vista "Home" podríamos realizar la operación.
+    4. Rediseño en la ruta a seguir para crear un usuario: se ha rediseñado y factorizado el método de creación, edición y eliminación de un usuario, haciendolo más sencillo e intuivo, ya que con un par de clicks desde la vista "Home" podríamos realizar la operación.
+    5. Impleentación de un dashboard: se ha creado un dashboard donde podremos visualizar el estado de las operaciones que hemos ido realizando como administrador, desde los usuarios creados, los que son administradores y los que no; hasta el estado de las votaciones (comenzadas, paradas y recontadas), esto mejoraría considerablemente a la anterior forma de visualizar estos datos.
+
 ## Visión global del proceso de desarrollo
+En esta sección vamos a detallar el proceso de desarrollo seguido y las herramientas que se han utilizado a lo largo de dicho proceso. Se va a detallar las herramientas utilizadas y cuáles son sus ventajas en comparación con otras y luego se va a tratar el propio proceso de desarrollo, desde la concepción del cambio en el proyecto hasta su puesta en producción, finalmente se va a poner un ejemplo de un cambio concreto que se podría realizar en este módulo.
+
+### Herramientas utilizadas en el desarrollo
+La elección de las herramientas adecuadas es fundamental, ya que estas son el núcleo del proceso de desarrollo, el uso de unas u otras herramientas va a determinar qué protocolos se van a seguir para la gestión de cambios, así como para la gestión de incidencias y la gestión de código fuente.
+
+Para el desarrollo de código se ha utilizado Visual Studio Code IDE (VS Code). La motivación para el uso de esta herramienta es que VS Code es uno de los entornos de desarrollo integrado más utilizado en la actualidad.
+
+En nuestro caso el proyecto decide consta principalmente de código Python, para el backend y para la parte del frontend se utiliza principalmente JavaScript y TypeScript, y librerias de frontend como React junto a JSX que añade el lenguaje de marcado integrado en el código. Para el despliegue de la aplicación se han escrito ficheros en Dockerfile y en docker-compose.yml
+
+VS Code proporciona una funcionalidad de autocompletado para cualquier extensión de fichero de manera instantánea, además mediante la instalación de extensiones gratuitas desde el market place podemos dotarnos de funcionalidades desarrolladas por la comunidad. VS Code viene con múltiples terminales integradas, lo que facilita la ejecución de comandos de manera paralela de manera sencilla. Por último y más importante, es gratuito.
+
+La tecnología usada para la gestión de código fuente es Git.
+
+Git es un sistema de control de versiones distribuido. Esto significa que un clon local del proyecto es un repositorio de control de versiones completo. Estos repositorios locales plenamente funcionales permiten trabajar sin conexión o de forma remota fácilmente. Los desarrolladores confirman su trabajo localmente y, a continuación, sincronizan su copia del repositorio con la copia en el servidor. Este paradigma es distinto del control de versiones centralizado, donde los clientes deben sincronizar el código con un servidor antes de crear nuevas versiones.
+
+Para la gestión de incidencias y como repositorio central se ha utilizado la plataforma de GitHub. Github es un portal para gestionar las aplicaciones que utilizan el sistema Git. Además de permitirte mirar el código y descargarte las diferentes versiones de una aplicación, la plataforma también hace las veces de red social conectando desarrolladores con usuarios para que estos puedan colaborar mejorando la aplicación.
+
+### Ciclo de vida del desarrollo
+Como propuesta de cambio proponemos permitir que el administrador pueda visualizar cuanta gente ha realizado la votación sin tener que contar todos los votos que devuelve el tally por el mismo. Para implementar dicha funcionalidad se propone añadir una columna a la tabla de votaciones que cuando una votación reciba la orden de tally aparecerá en ella el número de votaciones realizadas. 
+
+Una vez ejecutado el tally de la votación esta devolverá una lista con los votos emitidos por los votantes, la cual servirá para ver el número de votantes simplemente comprobando el tamaño de la lista de votos emitidos. Esto se calculará desde el fronted, el cual antes de mostrar la votación en sí realizará ese cálculo para alojarlo en la nueva columna creada.
+
+Para llevar a cabo la implementación de dicha funcionalidad es indispensable contar con el proyecto Decide desarrollado por los grupos de trabajo y por consiguiente, las dependencias necesarias de este proyecto (mencionadas en la sección Entorno de trabajo), le proyecto de React, un editor de código (recomendamos VS Code) y las funcionalidades de Git.
+
+Para empezar a desarrollar esta funcionalidad lo primero será crear una "Issue", lo podremos hacer desde GitHub con la opción Issues en el menú superior y posteriormente clickando en la opción "New issue", añadiendo el título y la descripción de la misma y el miembro del grupo al que asignaremos la tarea, además de adjuntarla a una Milestone del proyecto y finalmente añadirle las etiquetas correspondientes a la funcionalidad a desarrollar, junto con la prioridad que tendrá. Terminado lo anterior, se creará una rama a partir de la rama develop (según la estrategia de ramas definida por el equipo) y posteriormente se asociará la rama con la Issue creada anteriormente, tras esto ya se podrá comenzar con el desarrollo de la funcionalidad.
+
+Una vez llevado a cabo los cambios para implementar la nueva funcionalidad descrita, procederemos a realizar la Pull Request para alojar los cambios en la rama develop, y que todos los integrantes del grupo puedan disfrutar de ella. Asignaremos a uno o varios miembros del grupo la review del nuevo cambio, y una vez realizada, se esperará a que los Actions implementados en el proyecto "den el visto bueno", y se procederá a mergear los cambios con la rama develop.
+
 ## Entorno de desarrollo
 Para llevar a cabo este proyecto se ha utilizado el mismo entorno de desarrollo por todos los miembros del equipo, salvo por uno de ellos que uso Debian. En primer lugar se ha usado un Sistema Operativo Linux, Ubuntu en la versión 20.04 LTS o Debian 11, instalado bien en un disco duro externo o bien en una partición del disco de la máquina. Por otro lado, se ha utilizado VS Code en su versión 1.60 o superior para desarrollar el código. En cuanto al despliegue es importante tener instalado una distro de Linux y cumplir una serie de requisitos para que funcione el sistema al completo.
 
 Los pasos a seguir apra poder instalar el sistema son:
 
-1. En primer lugar se deberán instalar las dependencias necesarias para ejecutar el proyecto sin problemas. Esto se hará con el comando:
+- En primer lugar se deberán instalar las dependencias inciales que se adjuntaban en el video de la asignaturapara ejecutar el proyecto sin problemas. 
 
-`sudo apt-get install build-essential python3-dev python2.7-dev libldap2-dev libsasl2-dev tox lcov valgrind chromium-browser chromium-chromedriver`
-
-Además, se deberá instalar y tener activo un entorno virtual python.
+- Además, se deberá instalar y tener activo un entorno virtual python.
 
 `python3 -m venv nombreDirectorio`
 
 `source python3EnvDec/bin/activate`
 
-Además se instalará el paquete wheel para que las diversas herramientas que se usan sean interoperables:
+- Además se instalará el paquete wheel para que las diversas herramientas que se usan sean interoperables:
 
 `pip install wheel`
 
-Además, se ha usado la base de datos MongoDB desarrollada por el grupo decide-full-tortuga-4 en el proyecto. Por lo tanto, será indispensable la instalación de esta base de datos siguiendo las instrucciones de la documentación oficial para el SO Ubuntu.
+- Además, se ha usado la base de datos MongoDB desarrollada por el grupo decide-full-tortuga-4 en el proyecto. Por lo tanto, será indispensable la instalación de esta base de datos siguiendo las instrucciones de la documentación oficial para el SO Ubuntu.
 
-Clonaremos el repositorio remoto en nuestra máquina local con:
+- Para instalar la base de datos de MongoDB hay que seguir el siguiente enlace que se encuentra en el README del proyecto: https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/.
+
+- Clonaremos el repositorio remoto en nuestra máquina local con:
 
 `git clone https://github.com/Full-Tortuga/decide-full-tortuga.git`
 
-Habrá que cambiar los ficheros de configuración local_settings.py y settings.py para el correcto funcionamiento del proyecto. Hay un ejemplo de local_settings.py llamado local_settings.example.py.
+- Habrá que cambiar los ficheros de configuración local_settings.py y settings.py para el correcto funcionamiento del proyecto. Hay un ejemplo de local_settings.py llamado local_settings.example.py.
 
-Una vez realizado lo anterior, y encendida la base de datos, es necesario instalar las dependencias del proyecto que están en el fichero requirements.txt.
+- Una vez realizado lo anterior, y encendida la base de datos, es necesario instalar las dependencias del proyecto que están en el fichero requirements.txt.
 
 `pip install -r requirements.txt` 
 
-***
-Para poder desplegar el sistema en local (opción utilizada durante el desarrollo), tenemos que seguir todos los pasos anteriores y, además, los siguientes pasos:
-***
+- Para poder desplegar el sistema en local (opción utilizada durante el desarrollo), tenemos que seguir todos los pasos anteriores y, además, los siguientes pasos:
 
 - Con la base de datos y el entorno virtual iniciados, realizamos las siguientes instrucciones:
 `python ./manage.py makemigrations`
@@ -116,9 +174,9 @@ Para poder desplegar el sistema en local (opción utilizada durante el desarroll
 `npm run build`
 `npm start`
 
-Accedemos a la URL que hemos configurado en local_setting y settings y podremos acceder al sistema, concretamente para visualizar lo desarrollado por nuestro equipo, deberá acceder a la dirección `localhost:XXXX/administration`.
+- Accedemos a la URL que hemos configurado en local_setting y settings y podremos acceder al sistema, concretamente para visualizar lo desarrollado por nuestro equipo, deberá acceder a la dirección `localhost:XXXX/administration`.
 
-También podemos desplegar el sistema mediante una imagen Docker, para ello dejaremos un documenta adjuntado para no saturar la Wiki.
+- También podemos desplegar el sistema mediante una imagen Docker, para ello dejaremos un documenta adjuntado para no saturar la Wiki.
 ## Ejercicio de propuesta de cambio
 Se nos presenta el siguiente cambio:
 
@@ -138,41 +196,24 @@ Una vez abierta la issue, se trataría de cerrarla. Para ello, antes de todo, ab
 
 Tras esto, para no comprometer el funcionamiento de la rama principal, se creará una rama nueva en la que se harán todos los cambios oportunos y los commits que se consideren necesarios.
 
-
 Con el comando git checkout -b cambio generaremos una nueva rama llamada “cambio” y al mismo tiempo estamos moviéndonos a esta (para enviar nuestra rama local al servidor, deberemos hacer git push origin task).
 
-Una vez en la rama, generaremos todos los cambios pertinentes y cuando queramos subirlos a la rama en remoto tendremos que hacer lo siguiente.
+Para realizar el cambio, simeplemente tendremos que añadir una nueva columna a la tabla que se llamara "Conteo de votos", y cuando hagamos el tally de una votación, al devolvernos una lista con los votos emitidos por los votantes, simplemente tendremos que ver el tamaño de la lista y se pasará dicho dato a la columna creada anteriormente. 
 
-2.1. Tras hacer los cambios, los comprobamos git status esto nos dirá los archivos modificados, nuevos y borrados.
+Para subir los cambios realizaremos lo siguiente.
 
-2.2. Podremos añadir archivos al commit con git add <file> o descartar los cambios realizados en el directorio de trabajo con git restore <file>.
+- Añadiremos los archivos modificados al commit con el comando `git add <file>`.
 
-2.3. Una vez que hayamos añadido todos los archivos que queremos en el commit, escribimos git commit -m “Mensaje del commit” y ya solo quedaría hacer git push para que la rama en remoto esté actualizada.
+- Una vez añadidos los archivos que queremos en el commit, usaremos el comando `git commit -m “Mensaje del commit”` y ya solo quedaría hacer `git push` para que la rama en remoto esté actualizada.
 
-Cuando se crea terminada la tarea se procederá a mergear la rama master en la creada para resolver posibles conflictos entre ellas antes de hacer la pull request.
+Para que el cambio se encuentre en la rama develop se crea una Pull Request de la siguiente forma:
 
-3.1. La rama master ha podido seguir actualizándose mientras se realizaba la tarea, por lo que tendremos que repetir los pasos ya mencionados (git checkout master → git pull).
+- En el menú superior de nuestro repositorio de Github, se encuentra “Pull requests”, ahí dentro podremos pulsar en “New pull request”.
 
-3.2. Una vez actualizada volveremos a nuestra rama (git checkout task) y efectuaremos el merge con git merge master.
+- En esa ventana le daremos a “Create pull request” con la rama que nos interesa y asignar la review de tal manera que cuando se acepte la revisión se mergee la pull request y se cerrará su correspondiente issue automáticamente.
 
-3.3. Esta última operación puede dar lugar a conflictos como ya se ha dicho, si eso sucede, la operación se abortará y se le dirá que debe resolverlos.
+- Una vez creada, se ejecutarán las actions especificadas en el proyecto y si se ejecutan bien y un miembro del equipo la aprueba, el mergeo se desbloqueará.
 
- 3.3.1. Si hay conflictos, podemos resolverlos en nuestro entorno de desarrollo como podría ser VS Code. Al abrir el proyecto, nos mostrará los archivos con conflictos y nos dará la opción de conservar los cambios de nuestra rama, los de master o una combinación de ambos.
-
- 3.3.2. Tras resolver los conflictos se tendrá que hacer de nuevo un commit con los nuevos cambios y un push de la misma forma que se explicó anteriormente.
-3.4. Si no hubiera conflictos simplemente se haría git push tras el merge.
-
-Ya tenemos nuestra rama actualizada con los cambios de master, ¿cómo hacemos ahora para que esté en la rama principal y todo el mundo tenga acceso al cambio propuesto?
-
-Para ello se crea una pull request de la siguiente forma:
-
-En el menú superior de nuestro repositorio de Github, a la derecha de “Issues”, se encuentra “Pull requests”, ahí dentro podremos pulsar en “New pull request”.
-
-En esa ventana le daremos a “Create pull request” con la rama que nos interesa y podremos rellenar datos como los anteriores mencionados en la creación de la issue y asignar la tarea de tal manera que cuando se mergee la pull request, se cerrará su correspondiente issue automáticamente.
-
-Una vez creada, se ejecutarán las actions especificadas en el proyecto y si se ejecutan bien y un miembro del equipo la aprueba, el mergeo se desbloqueará.
-
-Puede darse el caso de que antes de mergearse, algún miembro del equipo pida que se realicen más cambios en la rama o bien que no pase los checks de las actions. En esos casos se deberán solucionar los asuntos en la rama de nuevo y volver a repetir el proceso de mergeo.
 ## Conclusiones y trabajo futuro
 - Durante la realización de este trabajo hemos aprendido a adaptarnos a un entorno de trabajo nuevo formando un proyecto grupal amplio subdividido en 4 equipos de 6 personas con un framework nuevo, Django. Debido a que nos encontramos en un trabajo grupal con más miembros, hemos aprendido a subdividirnos mejor las tareas y a mejorar la comunicación.
 
