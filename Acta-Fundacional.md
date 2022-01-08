@@ -35,16 +35,22 @@
 
 ![gitflow](https://wac-cdn.atlassian.com/dam/jcr:cc0b526e-adb7-4d45-874e-9bcea9898b4a/04%20Hotfix%20branches.svg?cdnVersion=62)
 
-# Resolución de conflictos
+# Resolución de incidencias
 Todos los conflictos serán tratados democráticamente y se expondrán y debatirán entre todos los miembros del equipo.
 A la hora de presentar un conflicto se definirán:
 - afectado
 - problema
 - posible responsable del problema
 
-## Ejemplos
+## Conflictos
 | Conflicto | Resolución |
 | --- | --- |
 | grupo - falta de implicación - integrante x | conversación amistosa, si persiste se votará democrática-mente cuanto debe bajar su factor de implicación |
 | grupo - discusiones personales | reunión de mediación por parte de un tercero, si el problema persiste y afecta al correcto desarrollo del proyecto se comunicara al coordinador|
 | grupo - discrepancias sobre resoluciones | se reunirán los miembros del grupo para exponer y votar por mayoría la mejor solución |
+
+## Incidencias de desarrollo
+| Incidencia | Resolución |
+| --- | --- |
+| PR - Discrepacias con el código a mergear | se realizará una review solicitando cambios pertinentes |
+| BUG - Alguna funcionalidad no funciona como debería o no cumple sus criterios | se creará un issue de BUG con el [teamplate](https://github.com/Full-Tortuga/decide-full-tortuga-admin/issues/new?assignees=&labels=bug&template=bug_report.md&title=BUG%3A+) facilitado y se asignará al responsable de la tarea |
