@@ -24,7 +24,7 @@
 # Apartados del documento
 ## Indicadores del proyecto
 | Miembro |	Horas |		Commits | 	Loc | 	Tests | Issues | Incremento |
-| --- | --- |--- |--- |--- |--- |
+| --- | --- |--- |--- |--- |--- | --- |
 | Alonso Martín, Fernando        |	10 | XX| XX | 11 | 6 | XX |
 | Alonso Pontiga, Pedro          |	10 | XX| XX | 16 | XX | XX |
 | Alonso Rocha, José Luis        |	10 | XX| XX | 7 | XX | XX |
@@ -84,19 +84,21 @@ Además la cuarta y la quinta vista comparten un componente similar, que es una 
 
 La cuarta vista, es la vista de gestión de usuarios donde una vez logueados como administrador podremos acceder, aquí el admin podrá realizar todo tipo de operaciones CRUD con los usuarios, desde crear nuevos usuarios hasta editarlos, eliminarlos e incluso darle características especiales como poder ser staff  o activo en la aplicación. Esta vista ha sido desarrollada utilizando el framework de React junto con la librería de Mui.
 
-La quinta y última vista, es la vista de gestión de votaciones donde una vez logueados como administrador podremos acceder, aquí el admin podrá realizar todo tipo de operaciones CRUD con las votaciones, desde crear nuevos votaciones hasta editarlos, eliminarlos e incluso inciar, parar y emepezar el conteo de una votación. Esta vista ha sido desarrollada utilizando el framework de React junto con la librería de Mui.
+La quinta y última vista, es la vista de gestión de votaciones donde una vez logueados como administrador podremos acceder, aquí el admin podrá realizar todo tipo de operaciones CRUD con las votaciones, desde crear nuevos votaciones hasta editarlos, eliminarlos e incluso iniciar, parar y empezar el conteo de una votación. Esta vista ha sido desarrollada utilizando el framework de React junto con la librería de Mui.
 
-Subsistemas
+### Subsistemas
+
 No se ha requerido implementar ningún nuevo subsistema para los incrementos que se han realizado en este proyecto.
 
-###Cambios del proyecto
+### Cambios del proyecto
+
 A continuación enumeraremos los cambios sustanciales efectuados en el proyecto
 
     1. Rediseño del panel de administración: se ha rediseñado el panel de administración utilizando la tecnología de React y la librería de Mui, haciéndolo más agradable e intuitivo. 
     2. Implementación de una API REST: también se ha implementado una API REST, donde se realizan las llamadas desde el frontend al backend para obtener, guardar, editar o eliminar los distintos objetos.
-    3. Rediseño en la ruta a seguir para crear una votación: se ha rediseñado y factorizado el método de creación, edición y eliminación de una votación, haciendolo más sencillo e intuivo, ya que con un par de clicks desde la vista "Home" podríamos realizar la operación.
-    4. Rediseño en la ruta a seguir para crear un usuario: se ha rediseñado y factorizado el método de creación, edición y eliminación de un usuario, haciendolo más sencillo e intuivo, ya que con un par de clicks desde la vista "Home" podríamos realizar la operación.
-    5. Impleentación de un dashboard: se ha creado un dashboard donde podremos visualizar el estado de las operaciones que hemos ido realizando como administrador, desde los usuarios creados, los que son administradores y los que no; hasta el estado de las votaciones (comenzadas, paradas y recontadas), esto mejoraría considerablemente a la anterior forma de visualizar estos datos.
+    3. Rediseño en la ruta a seguir para crear una votación: se ha rediseñado y factorizado el método de creación, edición y eliminación de una votación, haciéndolo más sencillo e intuitivo, ya que con un par de clicks desde la vista "Home" podríamos realizar la operación.
+    4. Rediseño en la ruta a seguir para crear un usuario: se ha rediseñado y factorizado el método de creación, edición y eliminación de un usuario, haciéndolo más sencillo e intuitivo, ya que con un par de clicks desde la vista "Home" podríamos realizar la operación.
+    5. Implementación de un dashboard: se ha creado un dashboard donde podremos visualizar el estado de las operaciones que hemos ido realizando como administrador, desde los usuarios creados, los que son administradores y los que no; hasta el estado de las votaciones (comenzadas, paradas y recontadas), esto mejoraría considerablemente a la anterior forma de visualizar estos datos.
 
 ## Visión global del proceso de desarrollo
 En esta sección vamos a detallar el proceso de desarrollo seguido y las herramientas que se han utilizado a lo largo de dicho proceso. Se va a detallar las herramientas utilizadas y cuáles son sus ventajas en comparación con otras y luego se va a tratar el propio proceso de desarrollo, desde la concepción del cambio en el proyecto hasta su puesta en producción, finalmente se va a poner un ejemplo de un cambio concreto que se podría realizar en este módulo.
@@ -106,7 +108,7 @@ La elección de las herramientas adecuadas es fundamental, ya que estas son el n
 
 Para el desarrollo de código se ha utilizado Visual Studio Code IDE (VS Code). La motivación para el uso de esta herramienta es que VS Code es uno de los entornos de desarrollo integrado más utilizado en la actualidad.
 
-En nuestro caso el proyecto decide consta principalmente de código Python, para el backend y para la parte del frontend se utiliza principalmente JavaScript y TypeScript, y librerias de frontend como React junto a JSX que añade el lenguaje de marcado integrado en el código. Para el despliegue de la aplicación se han escrito ficheros en Dockerfile y en docker-compose.yml
+En nuestro caso el proyecto decide consta principalmente de código Python, para el backend y para la parte del frontend se utiliza principalmente JavaScript y TypeScript, y librerías de frontend como React junto a JSX que añade el lenguaje de marcado integrado en el código. Para el despliegue de la aplicación se han escrito ficheros en Dockerfile y en docker-compose.yml
 
 VS Code proporciona una funcionalidad de autocompletado para cualquier extensión de fichero de manera instantánea, además mediante la instalación de extensiones gratuitas desde el market place podemos dotarnos de funcionalidades desarrolladas por la comunidad. VS Code viene con múltiples terminales integradas, lo que facilita la ejecución de comandos de manera paralela de manera sencilla. Por último y más importante, es gratuito.
 
@@ -130,9 +132,9 @@ Una vez llevado a cabo los cambios para implementar la nueva funcionalidad descr
 ## Entorno de desarrollo
 Para llevar a cabo este proyecto se ha utilizado el mismo entorno de desarrollo por todos los miembros del equipo, salvo por uno de ellos que uso Debian. En primer lugar se ha usado un Sistema Operativo Linux, Ubuntu en la versión 20.04 LTS o Debian 11, instalado bien en un disco duro externo o bien en una partición del disco de la máquina. Por otro lado, se ha utilizado VS Code en su versión 1.60 o superior para desarrollar el código. En cuanto al despliegue es importante tener instalado una distro de Linux y cumplir una serie de requisitos para que funcione el sistema al completo.
 
-Los pasos a seguir apra poder instalar el sistema son:
+Los pasos a seguir para poder instalar el sistema son:
 
-- En primer lugar se deberán instalar las dependencias inciales que se adjuntaban en el video de la asignaturapara ejecutar el proyecto sin problemas. 
+- En primer lugar se deberán instalar las dependencias iniciales que se adjuntaban en el video de la asignatura para ejecutar el proyecto sin problemas. 
 
 - Además, se deberá instalar y tener activo un entorno virtual python.
 
@@ -184,15 +186,15 @@ Se nos presenta el siguiente cambio:
 
 Actualmente, cuando una votación es registrada, iniciada y votada en nuestro sistema la tabla de votaciones muestra únicamente XXXX.
 
-Para la propuesta del cambio se debería crear una issue con un título y la descripción correspondiente a la modificación.
+Para la propuesta del cambio se debería crear una Issue con un título y la descripción correspondiente a la modificación.
 
 Para ello nos dirigimos al menú superior de nuestro repositorio en www.github.com y clicamos en la opción “Issues”.
 
 Ahora debemos pulsar el botón “New issue”. Este nos abre un formulario a rellenar con el título y la descripción.
 
-En el menú de la derecha podremos asignar la issue a miembros del equipo, etiquetar la issue según prioridad o tipo (bug, feat, document, etc.), ligarla a nuestro proyecto y tras originarla en “Submit new issue”.
+En el menú de la derecha podremos asignar la issue a miembros del equipo, etiquetar laIissue según prioridad o tipo (bug, enchancement, backend, etc.), ligarla a nuestro proyecto y tras originarla en “Submit new issue”.
 
-Una vez abierta la issue, se trataría de cerrarla. Para ello, antes de todo, abrimos la terminal y nos situamos en la carpeta de nuestro proyecto (suponemos que lo tenemos correctamente funcionando en nuestro equipo local). Comprobaremos que estamos “al día” y que los cambios que realicemos se harán en la última versión existente del proyecto.
+Una vez abierta la Issue, se trataría de cerrarla. Para ello, antes de todo, abrimos la terminal y nos situamos en la carpeta de nuestro proyecto (suponemos que lo tenemos correctamente funcionando en nuestro equipo local). Comprobaremos que estamos “al día” y que los cambios que realicemos se harán en la última versión existente del proyecto.
 
 Tras esto, para no comprometer el funcionamiento de la rama principal, se creará una rama nueva en la que se harán todos los cambios oportunos y los commits que se consideren necesarios.
 
