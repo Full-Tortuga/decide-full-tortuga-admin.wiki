@@ -25,7 +25,7 @@
 ## Indicadores del proyecto
 | Miembro |	Horas |		Commits | 	Loc | 	Tests | Issues | Incremento |
 | --- | --- |--- |--- |--- |--- | --- |
-| Alonso Martín, Fernando        |	10 | XX| XX | 11 | 6 | XX |
+| Alonso Martín, Fernando        |	10 | XX| XX | 11 | 6 | Ha implementado junto con sus compañeros José Nieves y Fernando Rabasco, el frontend de las vistas de Usuarios y Votaciones, además junto con Feranando Rabasco se han encargado de la redacción de los documentos a entregar (Wiki). También ha realizado tests de Selenium para los Usuarios de la aplicación |
 | Alonso Pontiga, Pedro          |	10 | XX| XX | 16 | XX | XX |
 | Alonso Rocha, José Luis        |	10 | XX| XX | 7 | XX | XX |
 | Beltrán Álvarez, Beatriz María |	10 | XX| XX | 6 | XX | XX |
