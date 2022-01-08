@@ -1,35 +1,62 @@
-Esta es una plantilla propuesta para llevar el diario del equipo. Esta plantilla se puede modificar o adaptar según las necesidades pero el diario del equipo debe seguir las recomendaciones que se exponen en este documento y en el enunciado del "Proyecto de curso" que se encuentra disponible en la wiki de la asignatura.
+# decide-full-tortuga-1
+- Grupo: 3.2
+- Curso escolar: 2021/2022
+- Asignatura: Evolución y gestión de la configuración
 
-Nombre del proyecto, por ejemplo: decide-full-guadalquivir-1
-(usar el nombra del proyecto siguiendo el patrón indicado)
+## Miembros del grupo: 
 
-grupo X (1, 2 o 3 según corresponda)
-Curso escolar: 2021/2022
-Asignatura: Evolución y gestión de la configuración
-Miembros del grupo (en orden alfabético según apellido):
-Apellidos, nombre
-Apellidos, nombre
-Apellidos, nombre
-Apellidos, nombre
-Apellidos, nombre
-Resumen de total de reuniones empleadas en el equipo
-Total de reuniones: TR
-Total de reuniones presenciales: TRP
-Total de reuniones virtuales: TRV
-Total de tiempo empleado en reuniones presenciales: TTRP
-Total de tiempo empleado en reuniones virtuales: TTRP
-Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
-ACTA 2021-01
-(usar el formato año-identificador para poner número al acta. En dicho identificador se recomienda usar un número incremental. La primera reunión deberá tener los acuerdos tomados para el "acta fundacional" según lo que se refleja en el enunciado del proyecto)
+- Alonso Martín, Fernando      
+- Alonso Pontiga, Pedro          
+- Alonso Rocha, José Luis        
+- Beltrán Álvarez, Beatriz María
+- Montiel Nieves, José          
+- Rabasco Ledesma, Fernando  
 
-Asistentes: A, B, C
-Acuerdos tomados:
-Acuerdo 2021-01-01: redacción del acuerdo
-..
-Acuerdo 2021-01-NN: redacción del acuerdo
-ACTA 2021-02
-Asistentes: A, B, C
-Acuerdos tomados:
-Acuerdo 2021-02-01: redacción del acuerdo
-..
-Acuerdo 2021-02-NN: redacción del acuerdo
+# Resumen del total de reuniones empleadas en el equipo:
+- Total de reuniones: 9
+- Total de reuniones presenciales: 1
+- Total de reuniones virtuales: 8
+- Total de tiempo empleado en reuniones presenciales: 3 horas y 30 min
+- Total de tiempo empleado en reuniones virtuales: 11 horas y 55 min
+
+# Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
+## ACTA 2021-01
+- Asistentes: Fernando Alonso Martín, Pedro Alonso Pontiga, José Luis Alonso Rocha, Beatriz Mª Beltrán Álvarez,  José Montiel Nieves, Fernando Rabasco Ledesma 
+- Acuerdos tomados:
+      o Acuerdo 2021-01-01: redacción del Workflow escogido por el equipo
+      o	Acuerdo 2021-01-02: redacción del estándar de Commits por el equipo
+      o	Acuerdo 2021-01-03: redacción del Tablero (Kanban) a usar por el equipo
+      o	Acuerdo 2021-01-04: redacción del acuerdo para la estrategia de ramas a usar por el equipo
+      o	Acuerdo 2021-01-05: redacción del acuerdo para la resolución de conflictos
+      o	Acuerdo 2021-01-06: redacción del acuerdo para el Acta Fundacional
+
+## ACTA 2021-02
+- Asistentes: Beatriz Mª Beltrán Álvarez,  José Montiel Nieves, dos miembros de cada uno de los grupos restantes con los que hacemos el full.
+- Acuerdos tomados:
+      o	Acuerdo 2021-02-01: acuerdo de los módulos que modificará cada grupo
+      o	Acuerdo 2021-02-02: acuerdo sobre la organización de los repositorios
+
+## ACTA 2021-03
+- Asistentes: José Montiel Nieves, Fernando Rabasco Ledesma, dos miembros de cada uno de los grupos restantes con los que hacemos el full.
+- Acuerdos tomados:
+      > 	Acuerdo 2021-03-01: modificación en el acuerdo de los módulos que modificará cada grupo
+
+## ACTA 2021-04
+- Asistentes: Fernando Alonso Martín, Pedro Alonso Pontiga, José Luis Alonso Rocha, Beatriz Mª Beltrán Álvarez, Fernando Rabasco Ledesma.
+- Acuerdos tomados:
+      o	Acuerdo 2021-04-01: acuerdo para la división del contenido y responsabilidades de los miembros del equipo respecto al incremento M1
+## ACTA 2021-05
+- Asistentes: Fernando Alonso Martín, Pedro Alonso Pontiga, José Luis Alonso Rocha, Beatriz Mª Beltrán Álvarez, Fernando Rabasco Ledesma.
+- Acuerdos tomados:
+      o	Acuerdo 2021-05-01: acuerdo para la división del contenido y responsabilidades de los miembros del equipo respecto al incremento M2
+
+## ACTA 2021-06
+- Asistentes: Fernando Alonso Martín, Pedro Alonso Pontiga, José Luis Alonso Rocha, Beatriz Mª Beltrán Álvarez, José Montiel Nieves,  Fernando Rabasco Ledesma.
+- Acuerdos tomados:
+      o	Acuerdo 2021-06-01: acuerdo para la división del contenido y responsabilidades de los miembros del equipo respecto al incremento M2
+
+## ACTA 2021-07
+- Asistentes: Fernando Alonso Martín, Pedro Alonso Pontiga, José Luis Alonso Rocha, Beatriz Mª Beltrán Álvarez, José Montiel Nieves, Fernando Rabasco Ledesma.
+- Acuerdos tomados:
+      o	Acuerdo 2021-07-01: acuerdo para la división del contenido y responsabilidades de los miembros del equipo respecto al incremento M3
+
