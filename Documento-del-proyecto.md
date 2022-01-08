@@ -25,13 +25,13 @@
 ## Indicadores del proyecto
 | Miembro |	Horas |		Commits | 	Loc | 	Tests | Issues | Incremento |
 | --- | --- |--- |--- |--- |--- | --- |
-| Alonso Martín, Fernando        |	10 | XX| XX | 11 | 6 | Ha implementado junto con sus compañeros José Nieves y Fernando Rabasco, el frontend de las vistas de Usuarios y Votaciones, además junto con Feranando Rabasco se han encargado de la redacción de los documentos a entregar (Wiki). También ha realizado tests de Selenium para los Usuarios de la aplicación |
-| Alonso Pontiga, Pedro          |	10 | XX| XX | 16 | XX | XX |
-| Alonso Rocha, José Luis        |	10 | XX| XX | 7 | XX | XX |
-| Beltrán Álvarez, Beatriz María |	10 | XX| XX | 6 | XX | XX |
-| Montiel Nieves, José           |	10 | XX| XX | 20 | XX | XX |
-| Rabasco Ledesma, Fernando      |	10 | XX| XX | 6 | XX | XX |
-| TOTAL                          |	10 | XX| XX | 51 | XX | XX |
+| Alonso Martín, Fernando        |	10 | XX| XX | 6 | 11 | Ha implementado junto con sus compañeros José Nieves y Fernando Rabasco, el frontend de las vistas de Usuarios y Votaciones, además junto con Feranando Rabasco se han encargado de la redacción de los documentos a entregar (Wiki). También ha realizado tests de Selenium para los Usuarios de la aplicación |
+| Alonso Pontiga, Pedro          |	10 | XX| XX | XX | 16| XX |
+| Alonso Rocha, José Luis        |	10 | XX| XX | XX | 7 | XX |
+| Beltrán Álvarez, Beatriz María |	10 | XX| XX | XX | 6 | XX |
+| Montiel Nieves, José           |	10 | XX| XX | XX | 20 | XX |
+| Rabasco Ledesma, Fernando      |	10 | XX| XX | XX | 6 | XX |
+| TOTAL                          |	10 | XX| XX | 51 | 51 | XX |
 
 ## Integración con otros equipos 
 - [decide-full-tortuga-2](https://github.com/Full-Tortuga/decide-full-tortuga-visualizacion): el grupo 2 se encargó del módulo de visualización y además se encargó de la creación de nuevos tipos de votaciones (de preferencia, binarias, etc.). Estos cambios no han sido integrados en nuestro proyecto. 
