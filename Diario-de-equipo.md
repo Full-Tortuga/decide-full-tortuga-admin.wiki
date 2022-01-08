@@ -21,42 +21,79 @@
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ## ACTA 2021-01
-- Asistentes: Fernando Alonso Martín, Pedro Alonso Pontiga, José Luis Alonso Rocha, Beatriz Mª Beltrán Álvarez,  José Montiel Nieves, Fernando Rabasco Ledesma 
-- Acuerdos tomados:
-      o Acuerdo 2021-01-01: redacción del Workflow escogido por el equipo
-      o	Acuerdo 2021-01-02: redacción del estándar de Commits por el equipo
-      o	Acuerdo 2021-01-03: redacción del Tablero (Kanban) a usar por el equipo
-      o	Acuerdo 2021-01-04: redacción del acuerdo para la estrategia de ramas a usar por el equipo
-      o	Acuerdo 2021-01-05: redacción del acuerdo para la resolución de conflictos
-      o	Acuerdo 2021-01-06: redacción del acuerdo para el Acta Fundacional
+### Asistentes: 
+- Fernando Alonso Martín
+- Pedro Alonso Pontiga
+- José Luis Alonso Rocha
+- Beatriz Mª Beltrán Álvarez
+- José Nieves Montiel
+- Fernando Rabasco Ledesma 
+
+### Acuerdos tomados:
+- Acuerdo 2021-01-01: redacción del Workflow escogido por el equipo
+- Acuerdo 2021-01-02: redacción del estándar de Commits por el equipo
+- Acuerdo 2021-01-03: redacción del Tablero (Kanban) a usar por el equipo   
+- Acuerdo 2021-01-04: redacción del acuerdo para la estrategia de ramas a usar por el equipo
+- Acuerdo 2021-01-05: redacción del acuerdo para la resolución de conflictos
+- Acuerdo 2021-01-06: redacción del acuerdo para el Acta Fundacional
 
 ## ACTA 2021-02
-- Asistentes: Beatriz Mª Beltrán Álvarez,  José Montiel Nieves, dos miembros de cada uno de los grupos restantes con los que hacemos el full.
-- Acuerdos tomados:
-      o	Acuerdo 2021-02-01: acuerdo de los módulos que modificará cada grupo
-      o	Acuerdo 2021-02-02: acuerdo sobre la organización de los repositorios
+### Asistentes: 
+- Beatriz Mª Beltrán Álvarez
+- José Nieves Montiel
+- Dos miembros de cada uno de los grupos restantes con los que hacemos el full.
+### Acuerdos tomados:
+- Acuerdo 2021-02-01: acuerdo de los módulos que modificará cada grupo.
+- Acuerdo 2021-02-02: acuerdo sobre la organización de los repositorios.
 
 ## ACTA 2021-03
-- Asistentes: José Montiel Nieves, Fernando Rabasco Ledesma, dos miembros de cada uno de los grupos restantes con los que hacemos el full.
-- Acuerdos tomados:
-      > 	Acuerdo 2021-03-01: modificación en el acuerdo de los módulos que modificará cada grupo
+### Asistentes: 
+- José Nieves Montiel 
+- Fernando Rabasco Ledesma
+- Dos miembros de cada uno de los grupos restantes con los que hacemos el full.
+### Acuerdos tomados:
+- Acuerdo 2021-03-01: modificación en el acuerdo de los módulos que modificará cada grupo.
 
 ## ACTA 2021-04
-- Asistentes: Fernando Alonso Martín, Pedro Alonso Pontiga, José Luis Alonso Rocha, Beatriz Mª Beltrán Álvarez, Fernando Rabasco Ledesma.
-- Acuerdos tomados:
-      o	Acuerdo 2021-04-01: acuerdo para la división del contenido y responsabilidades de los miembros del equipo respecto al incremento M1
+### Asistentes: 
+- Fernando Alonso Martín
+- Pedro Alonso Pontiga
+- José Luis Alonso Rocha
+- Beatriz Mª Beltrán Álvarez
+- Fernando Rabasco Ledesma 
+### Acuerdos tomados:
+- Acuerdo 2021-04-01: acuerdo para la división del contenido y responsabilidades de los miembros del equipo respecto al incremento M1.
+
 ## ACTA 2021-05
-- Asistentes: Fernando Alonso Martín, Pedro Alonso Pontiga, José Luis Alonso Rocha, Beatriz Mª Beltrán Álvarez, Fernando Rabasco Ledesma.
-- Acuerdos tomados:
-      o	Acuerdo 2021-05-01: acuerdo para la división del contenido y responsabilidades de los miembros del equipo respecto al incremento M2
+### Asistentes: 
+- Fernando Alonso Martín
+- Pedro Alonso Pontiga
+- José Luis Alonso Rocha
+- Beatriz Mª Beltrán Álvarez
+- José Nieves Montiel
+- Fernando Rabasco Ledesma 
+
+### Acuerdos tomados:
+- Acuerdo 2021-05-01: acuerdo para la división del contenido y responsabilidades de los miembros del equipo respecto al incremento M2.
 
 ## ACTA 2021-06
-- Asistentes: Fernando Alonso Martín, Pedro Alonso Pontiga, José Luis Alonso Rocha, Beatriz Mª Beltrán Álvarez, José Montiel Nieves,  Fernando Rabasco Ledesma.
-- Acuerdos tomados:
-      o	Acuerdo 2021-06-01: acuerdo para la división del contenido y responsabilidades de los miembros del equipo respecto al incremento M2
+### Asistentes: 
+- Fernando Alonso Martín
+- Pedro Alonso Pontiga
+- José Luis Alonso Rocha
+- Beatriz Mª Beltrán Álvarez
+- José Nieves Montiel
+- Fernando Rabasco Ledesma 
+### Acuerdos tomados:
+- Acuerdo 2021-06-01: modificación del acuerdo para la división del contenido y responsabilidades de los miembros del equipo respecto al incremento M2.
 
 ## ACTA 2021-07
-- Asistentes: Fernando Alonso Martín, Pedro Alonso Pontiga, José Luis Alonso Rocha, Beatriz Mª Beltrán Álvarez, José Montiel Nieves, Fernando Rabasco Ledesma.
-- Acuerdos tomados:
-      o	Acuerdo 2021-07-01: acuerdo para la división del contenido y responsabilidades de los miembros del equipo respecto al incremento M3
-
+### Asistentes: 
+- Fernando Alonso Martín
+- Pedro Alonso Pontiga
+- José Luis Alonso Rocha
+- Beatriz Mª Beltrán Álvarez
+- José Nieves Montiel
+- Fernando Rabasco Ledesma 
+### Acuerdos tomados:
+- Acuerdo 2021-07-01: acuerdo para la división del contenido y responsabilidades de los miembros del equipo respecto al incremento M3.
