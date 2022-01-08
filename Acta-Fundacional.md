@@ -53,4 +53,4 @@ A la hora de presentar un conflicto se definirán:
 | Incidencia | Resolución |
 | --- | --- |
 | PR - Discrepacias con el código a mergear | se realizará una review solicitando cambios pertinentes |
-| BUG - Alguna funcionalidad no funciona como debería o no cumple sus criterios | se creará un issue de BUG con el [teamplate](https://github.com/Full-Tortuga/decide-full-tortuga-admin/issues/new?assignees=&labels=bug&template=bug_report.md&title=BUG%3A+) facilitado y se asignará al responsable de la tarea |
+| BUG - Alguna funcionalidad no funciona como debería o no cumple sus criterios | se creará un issue de BUG con el [template](https://github.com/Full-Tortuga/decide-full-tortuga-admin/issues/new?assignees=&labels=bug&template=bug_report.md&title=BUG%3A+) facilitado y se asignará al responsable de la tarea |
