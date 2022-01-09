@@ -26,7 +26,7 @@
 - Pedro Alonso Pontiga
 - José Luis Alonso Rocha
 - Beatriz Mª Beltrán Álvarez
-- José Nieves Montiel
+- José Montiel Nieves
 - Fernando Rabasco Ledesma 
 
 ### Acuerdos tomados:
@@ -40,7 +40,7 @@
 ## ACTA 2021-02
 ### Asistentes: 
 - Beatriz Mª Beltrán Álvarez
-- José Nieves Montiel
+- José Montiel Nieves
 - Dos miembros de cada uno de los grupos restantes con los que hacemos el full.
 ### Acuerdos tomados:
 - Acuerdo 2021-02-01: acuerdo de los módulos que modificará cada grupo.
@@ -48,7 +48,7 @@
 
 ## ACTA 2021-03
 ### Asistentes: 
-- José Nieves Montiel 
+- José Montiel Nieves 
 - Fernando Rabasco Ledesma
 - Dos miembros de cada uno de los grupos restantes con los que hacemos el full.
 ### Acuerdos tomados:
@@ -70,7 +70,7 @@
 - Pedro Alonso Pontiga
 - José Luis Alonso Rocha
 - Beatriz Mª Beltrán Álvarez
-- José Nieves Montiel
+- José Montiel Nieves
 - Fernando Rabasco Ledesma 
 
 ### Acuerdos tomados:
@@ -82,7 +82,7 @@
 - Pedro Alonso Pontiga
 - José Luis Alonso Rocha
 - Beatriz Mª Beltrán Álvarez
-- José Nieves Montiel
+- José Montiel Nieves
 - Fernando Rabasco Ledesma 
 ### Acuerdos tomados:
 - Acuerdo 2021-06-01: modificación del acuerdo para la división del contenido y responsabilidades de los miembros del equipo respecto al incremento M2.
@@ -93,7 +93,7 @@
 - Pedro Alonso Pontiga
 - José Luis Alonso Rocha
 - Beatriz Mª Beltrán Álvarez
-- José Nieves Montiel
+- José Montiel Nieves
 - Fernando Rabasco Ledesma 
 ### Acuerdos tomados:
 - Acuerdo 2021-07-01: acuerdo para la división del contenido y responsabilidades de los miembros del equipo respecto al incremento M3.
