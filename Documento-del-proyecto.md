@@ -27,8 +27,8 @@
 | --- | --- |--- |--- |--- |--- | --- |
 | Alonso Martín, Fernando        |	10 | XX| XX | 6 | 11 | Ha implementado junto con sus compañeros José Montiel y Fernando Rabasco, el frontend de las vistas de Usuarios y Votaciones, además junto con Feranando Rabasco y Beatriz Álvarez se han encargado de la redacción de los documentos a entregar (Wiki). También ha realizado tests de Selenium para los Usuarios y las Votaciones de la aplicación |
 | Alonso Pontiga, Pedro          |	10 | XX| XX | XX | 16| Ha trabajado mayormente en el backend implementando permisions para los endpoints, las operaciones CRUD de los endpoints de user, login y logout y ayudando a la completitud y mejora de los demás endpoints. Además ha implementado junto a sus compañeros de backend José Luis y Beatriz María el endpoint de votacion. También ha implementado hooks de git para facilitar el uso de plantillas de commit y ha configurado el despliegue en heroku de forma dual a traves de workflows de github teniéndose desplegados por un lado la rama develop y por otro la rama main. Por ultimo tambien ha realizado los tets de la api de auth y además los test de la api de voting junto a José Montiel. |
-| Alonso Rocha, José Luis        |	10 | XX| XX | XX | 7 | XX |
-| Beltrán Álvarez, Beatriz María |	10 | XX| XX | XX | 7 | XX |
+| Alonso Rocha, José Luis        |	10 | XX| XX | 12 | 7 | Se ha centrado en construir la parte del backend junto a Pedro Alonso Pontiga y Beatriz María. Ha implementado las operaciones CRUD de Key, Auth, Question, Census y parte de Votings, además de realizar pequeños arreglos mínimos. Finalmente, ha implementado junto Beatriz María las pruebas necesarias para cada uno de los endpoints de Census y Question. |
+| Beltrán Álvarez, Beatriz María |	10 | XX| XX | 12 | 7 | XX |
 | Montiel Nieves, José           |	10 | XX| XX | XX | 20 | XX |
 | Rabasco Ledesma, Fernando      |	10 | XX| XX | XX | 7 | XX |
 | TOTAL                          |	10 | XX| XX | 51 | 51 | XX |
