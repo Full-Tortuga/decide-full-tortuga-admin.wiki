@@ -21,7 +21,8 @@
 - Tiempo total en reuniones presenciales: 3 horas y 30 min
 - Tiempo total en reuniones virtuales: 11 horas y 55 min
 
-# Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
+# Actas y acuerdos
+
 ## ACTA 2021-01
 ### Asistentes: 
 - Fernando Alonso Martín
