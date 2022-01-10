@@ -24,7 +24,4 @@
 ## Documentos
 - [Acta fundacional](https://github.com/Full-Tortuga/decide-full-tortuga-admin/wiki/Acta-Fundacional)
 - [Diario del equipo](https://github.com/Full-Tortuga/decide-full-tortuga-admin/wiki/Diario-del-equipo)
-
-## Entornos de despliegue
-- [TEST ENV (develop)](https://decide-full-tortuga-admin-dev.herokuapp.com/administration/)
-- [PROD ENV (main)](https://decide-full-tortuga-admin.herokuapp.com/administration/)
+- [Documentación](https://github.com/Full-Tortuga/decide-full-tortuga-admin/wiki/Documentación)
