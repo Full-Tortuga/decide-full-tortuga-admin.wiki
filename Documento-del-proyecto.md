@@ -194,11 +194,20 @@ En nuestro caso el proyecto decide consta principalmente de código Python, para
 VS Code proporciona una funcionalidad de autocompletado para cualquier extensión de fichero de manera instantánea, además mediante la instalación de extensiones gratuitas desde el market place podemos dotarnos de funcionalidades desarrolladas por la comunidad. VS Code viene con múltiples terminales integradas, lo que facilita la ejecución de comandos de manera paralela de manera sencilla. Por último y más importante, es gratuito. Además se ha hecho uso de numerosas extensiones para facilitar el flujo de desarrollo.
 
 #### Gestión del código
-La tecnología usada para la gestión de código fuente es Git.
+En primer lugar, para la estrategia de gestión de ramas, se ha seguido GitFlow. Se ha seguido una nomenclatura específica para nombrar a las ramas, dependiendo de la incidencia con la que esté relacionada. 
 
-Git es un sistema de control de versiones distribuido. Esto significa que un clon local del proyecto es un repositorio de control de versiones completo. Estos repositorios locales plenamente funcionales permiten trabajar sin conexión o de forma remota fácilmente. Los desarrolladores confirman su trabajo localmente y, a continuación, sincronizan su copia del repositorio con la copia en el servidor. Este paradigma es distinto del control de versiones centralizado, donde los clientes deben sincronizar el código con un servidor antes de crear nuevas versiones.
+> tipoRama/#nºincidencia-nombre-rama
 
-Para la gestión de incidencias y como repositorio central se ha utilizado la plataforma de GitHub. Github es un portal para gestionar las aplicaciones que utilizan el sistema Git. Además de permitirte mirar el código y descargarte las diferentes versiones de una aplicación, la plataforma también hace las veces de red social conectando desarrolladores con usuarios para que estos puedan colaborar mejorando la aplicación.
+Se ha establecido una plantilla para realizar los Commits:
+
+> #nºincidencia – tipoCommit : descripción del commit <cuerpo del commit>
+
+Hay multitud de tipos de commit para definir específicamente en qué se ha trabajado: feat, wip, fix, ci, refactor…
+Al acabar de realizar el trabajo en una rama, cada miembro crea una pull request para mergear los cambios con la rama “develop” (siguiendo el flujo de GitFlow). 
+
+En dicha pull request se solicita la revisión de los cambios por otro miembro del trabajo. Tras obtener la aprobación, se mergeará la pull request.
+
+Finalmente, cuando se considere necesario, se realizará una release pasando todos los cambios de cada incremento de la rama develop a main.
 
 ### Ciclo de vida del desarrollo
 #### Desarrollo de funcionalidad
