@@ -34,4 +34,4 @@
 ## Documentos
 - [Acta fundacional](https://github.com/Full-Tortuga/decide-full-tortuga-admin/wiki/Acta-Fundacional)
 - [Diario del equipo](https://github.com/Full-Tortuga/decide-full-tortuga-admin/wiki/Diario-del-equipo)
-- [Documento del proyecto](https://github.com/Full-Tortuga/decide-full-tortuga-admin/wiki/Documentación)
+- [Documento del proyecto](https://github.com/Full-Tortuga/decide-full-tortuga-admin/wiki/Documento-del-proyecto)
