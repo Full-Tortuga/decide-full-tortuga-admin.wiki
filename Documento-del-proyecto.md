@@ -97,13 +97,28 @@ Para la gestión de cambios o incidencias, dependiendo del tipo se manejaba de u
 | PR - Discrepancias con el código a mergear | Se realizará una review solicitando cambios pertinentes |
 | BUG - Alguna funcionalidad no funciona como debería o no cumple sus criterios | Se creará una issue de BUG con el [template](https://github.com/Full-Tortuga/decide-full-tortuga-admin/issues/new?assignees=&labels=bug&template=bug_report.md&title=BUG%3A+) facilitado y se asignará al responsable de la tarea |
 
-En cuanto a la comunicación del grupo, se han utilizado dos medios de comunicación: Whatsapp y Discord. En Whatsapp normalmente se acordaban las horas para las reuniones grupales y se avisaba de que se habían terminado funcionalidades o preguntar dudas. En Discord se revisaban las Pull Request, se realizaban documentos y se realizaban las reuniones.
+### Comunicaciones 
+En cuanto a la comunicación del grupo, se han utilizado tres medios de comunicación: Whatsapp, Discord y las PR e issues de githu. 
+
+En Whatsapp normalmente se acordaban las horas para las reuniones grupales y se avisaba de que se habían terminado funcionalidades o preguntar dudas.
+
+En discord se realizan sesiones de pair-programming o revisiones y reuniones virtuales conjuntas.
+
+En github se realizan code-reviews y se solicitan cambios o se notifican defectos en la implementacion de ciertas tareas.
 
 ## Descripción del sistema
 En esta sección se describirá el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto.
 
 ### Diseño del sistema
-#### Diseño de navegabilidad del sistema
+#### Arquitectura
+El nuevo subsistema esta compuesto por:
+- API REST basada en django-rest-framework
+    - uso de los modelos base de django
+    - servicios REST: se cubre la funcionalidad base de decide mediante controladores REST
+- React frontend
+    - se comunica con el backend mediante http
+
+#### Usabilidad
 Se han desarrollado cinco pantallas o vistas por parte del equipo de trabajo. La primera vista, se corresponde con la página de logueo, donde si eres admin de la aplicación podrás loguearte, esta vista ha sido desarrollada mediante React y la librería de Mui. Esta vista es accesible desde el endpoint http://localhost:8000/administration. Esta vista también contiene los enlaces:
 
 A partir de la primera vista, todas tienen una serie de componentes comunes, entre ellos la opción de desloguearse y un menú de navegabilidad entre las distintas opciones que se ofrecen al administrador, ambos realizados con React y junto con al librería de Mui.
