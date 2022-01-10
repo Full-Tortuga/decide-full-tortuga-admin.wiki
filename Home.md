@@ -15,8 +15,15 @@
 | Rabasco Ledesma, Fernando      |	10 |
 
 # Enlaces de interés:
-- [repositorio](https://github.com/Full-Tortuga/decide-full-tortuga-admin)
-- [acta fundacional](https://github.com/Full-Tortuga/decide-full-tortuga-admin/wiki/Acta-Fundacional)
+## Repos
+- [Repositorio general](https://github.com/Full-Tortuga/decide-full-tortuga)
+- [Repositorio decide-full-tortuga-1](https://github.com/Full-Tortuga/decide-full-tortuga-admin)
+## Despliegue
+- [Prod en Heroku](https://decide-full-tortuga-admin.herokuapp.com/administration/home)
+- [Test en Heroku](https://decide-full-tortuga-admin-dev.herokuapp.com/administration/home)
+## Documentos
+- [Acta fundacional](https://github.com/Full-Tortuga/decide-full-tortuga-admin/wiki/Acta-Fundacional)
+- [Diario del equipo](https://github.com/Full-Tortuga/decide-full-tortuga-admin/wiki/Diario-del-equipo)
 
 ## Entornos de despliegue
 - [TEST ENV (develop)](https://decide-full-tortuga-admin-dev.herokuapp.com/administration/)
