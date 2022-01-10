@@ -90,15 +90,6 @@ Además, siguiendo la plantilla acordada para los commits, se acordaron diferent
 - style: un commit de tipo style es para añadir estilos a alguna parte del frontend
 - refactor: un commit de tipo refactor es para refactorización de código
 
-### Comunicaciones 
-En cuanto a la comunicación del grupo, se han utilizado tres medios de comunicación: Whatsapp, Discord y las PR e issues de githu. 
-
-En Whatsapp normalmente se acordaban las horas para las reuniones grupales y se avisaba de que se habían terminado funcionalidades o preguntar dudas.
-
-En discord se realizan sesiones de pair-programming o revisiones y reuniones virtuales conjuntas.
-
-En github se realizan code-reviews y se solicitan cambios o se notifican defectos en la implementacion de ciertas tareas.
-
 ## Descripción del sistema
 En esta sección se describirá el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto.
 
@@ -157,14 +148,26 @@ A continuación enumeraremos los cambios sustanciales efectuados en el proyecto
 En esta sección vamos a detallar el proceso de desarrollo seguido y las herramientas que se han utilizado a lo largo de dicho proceso. Se va a detallar las herramientas utilizadas y cuáles son sus ventajas en comparación con otras y luego se va a tratar el propio proceso de desarrollo, desde la concepción del cambio en el proyecto hasta su puesta en producción, finalmente se va a poner un ejemplo de un cambio concreto que se podría realizar en este módulo.
 
 ### Herramientas utilizadas en el desarrollo
+
+#### Comunicaciones 
+En cuanto a la comunicación del grupo, se han utilizado tres medios de comunicación: Whatsapp, Discord y las PR e issues de githu. 
+
+En Whatsapp normalmente se acordaban las horas para las reuniones grupales y se avisaba de que se habían terminado funcionalidades o preguntar dudas.
+
+En discord se realizan sesiones de pair-programming o revisiones y reuniones virtuales conjuntas.
+
+En github se realizan code-reviews y se solicitan cambios o se notifican defectos en la implementacion de ciertas tareas.
+
+#### Desarrollo
 La elección de las herramientas adecuadas es fundamental, ya que estas son el núcleo del proceso de desarrollo, el uso de unas u otras herramientas va a determinar qué protocolos se van a seguir para la gestión de cambios, así como para la gestión de incidencias y la gestión de código fuente.
 
 Para el desarrollo de código se ha utilizado Visual Studio Code IDE (VS Code). La motivación para el uso de esta herramienta es que VS Code es uno de los entornos de desarrollo integrado más utilizado en la actualidad.
 
-En nuestro caso el proyecto decide consta principalmente de código Python, para el backend y para la parte del frontend se utiliza principalmente JavaScript y TypeScript, y librerías de frontend como React junto a JSX que añade el lenguaje de marcado integrado en el código. Para el despliegue de la aplicación se han escrito ficheros en Dockerfile y en docker-compose.yml
+En nuestro caso el proyecto decide consta principalmente de código Python, para el backend y para la parte del frontend se utiliza principalmente JavaScript y TypeScript, y librerías de frontend como React junto a JSX que añade el lenguaje de marcado integrado en el código.
 
-VS Code proporciona una funcionalidad de autocompletado para cualquier extensión de fichero de manera instantánea, además mediante la instalación de extensiones gratuitas desde el market place podemos dotarnos de funcionalidades desarrolladas por la comunidad. VS Code viene con múltiples terminales integradas, lo que facilita la ejecución de comandos de manera paralela de manera sencilla. Por último y más importante, es gratuito.
+VS Code proporciona una funcionalidad de autocompletado para cualquier extensión de fichero de manera instantánea, además mediante la instalación de extensiones gratuitas desde el market place podemos dotarnos de funcionalidades desarrolladas por la comunidad. VS Code viene con múltiples terminales integradas, lo que facilita la ejecución de comandos de manera paralela de manera sencilla. Por último y más importante, es gratuito. Además se ha hecho uso de numerosas extensiones para facilitar el flujo de desarrollo.
 
+#### Gestión del código
 La tecnología usada para la gestión de código fuente es Git.
 
 Git es un sistema de control de versiones distribuido. Esto significa que un clon local del proyecto es un repositorio de control de versiones completo. Estos repositorios locales plenamente funcionales permiten trabajar sin conexión o de forma remota fácilmente. Los desarrolladores confirman su trabajo localmente y, a continuación, sincronizan su copia del repositorio con la copia en el servidor. Este paradigma es distinto del control de versiones centralizado, donde los clientes deben sincronizar el código con un servidor antes de crear nuevas versiones.
@@ -224,7 +227,7 @@ Los cambios podrán visualizarse en vivo lo que facilitará el desarrollo.
 ## Ejercicio de propuesta de cambio
 Se nos presenta el siguiente cambio:
 
-“Una vez se registre una votación, quiero que la tabla de votaciones muestre una columna donde diga cuantos personas han votado”
+> “Una vez se registre una votación, quiero que la tabla de votaciones muestre una columna donde diga cuantos personas han votado en total”
 
 Actualmente, cuando una votación es registrada, iniciada y votada en nuestro sistema la tabla de votaciones muestra únicamente XXXX.
 
@@ -261,4 +264,6 @@ Para que el cambio se encuentre en la rama develop se crea una Pull Request de l
 ## Conclusiones y trabajo futuro
 - Durante la realización de este trabajo hemos aprendido a adaptarnos a un entorno de trabajo nuevo formando un proyecto grupal amplio subdividido en 4 equipos de 6 personas con un framework nuevo, Django. Debido a que nos encontramos en un trabajo grupal con más miembros, hemos aprendido a subdividirnos mejor las tareas y a mejorar la comunicación.
 
-- Las mejoras para cursos siguientes son: implementar que se puedan realizar más tipos de votaciones (implementadas por el grupo decide-full-tortuga-X) como las binarias, las múltiples o las de preferencia.
+- Las mejoras para cursos siguientes son:
+  - implementar que se puedan realizar más tipos de votaciones (implementadas por el grupo decide-full-tortuga-X) como las binarias, las múltiples o las de preferencia.
+  - mejorar el dashboard ofreciendo mas estadísticas e información útil.
