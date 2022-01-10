@@ -25,7 +25,7 @@
 - [Acta fundacional](https://github.com/Full-Tortuga/decide-full-tortuga-admin/wiki/Acta-Fundacional)
 - [Diario del equipo](https://github.com/Full-Tortuga/decide-full-tortuga-admin/wiki/Diario-del-equipo)
 
-# Apartados del documento
+# Documentación
 ## Indicadores del proyecto
 | Miembro |	Horas |		Commits | 	Loc | 	Tests | Issues | Incremento |
 | --- | --- |--- |--- |--- |--- | --- |
