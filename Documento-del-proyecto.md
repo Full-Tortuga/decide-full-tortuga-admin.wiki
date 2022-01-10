@@ -190,55 +190,38 @@ Para empezar a desarrollar esta funcionalidad lo primero será crear una "Issue"
 Una vez llevado a cabo los cambios para implementar la nueva funcionalidad descrita, procederemos a realizar la Pull Request para alojar los cambios en la rama develop, y que todos los integrantes del grupo puedan disfrutar de ella. Asignaremos a uno o varios miembros del grupo la review del nuevo cambio, y una vez realizada, se esperará a que los Actions implementados en el proyecto "den el visto bueno", y se procederá a mergear los cambios con la rama develop.
 
 ## Entorno de desarrollo
-Para llevar a cabo este proyecto se ha utilizado el mismo entorno de desarrollo por todos los miembros del equipo, salvo por uno de ellos que uso Debian. En primer lugar se ha usado un Sistema Operativo Linux, Ubuntu en la versión 20.04 LTS o Debian 11, instalado bien en un disco duro externo o bien en una partición del disco de la máquina. Por otro lado, se ha utilizado VS Code en su versión 1.60 o superior para desarrollar el código. En cuanto al despliegue es importante tener instalado una distro de Linux y cumplir una serie de requisitos para que funcione el sistema al completo.
 
-Los pasos a seguir para poder instalar el sistema son:
+### Sistemas operativos
+Principalmente se ha hecho uso de linux (Debian y Ubuntu) o WSL.
 
-- En primer lugar se deberán instalar las dependencias iniciales que se adjuntaban en el video de la asignatura para ejecutar el proyecto sin problemas. 
+### IDE
+Se ha utilizado VS Code en su versión 1.60 o superior para desarrollar el código. 
 
-- Además, se deberá instalar y tener activo un entorno virtual python.
+### Instalación
+Los pasos a seguir para poder instalar el sistema quedan indicados en el readme.
 
-`python3 -m venv nombreDirectorio`
+Se especifican los procesos de instalación de todas las nuevas funcionalidades implementadas por los distintos grupos.
+- Setup inicial de decide (ya existente)
+- Configuración de MongoDB
+- Configuración de LDAP
+- Construcción y uso del nuevo panel de administración
 
-`source python3EnvDec/bin/activate`
+#### Panel de administración
+Para instalar y hacer uso del panel de administración:
 
-- Además se instalará el paquete wheel para que las diversas herramientas que se usan sean interoperables:
+- `cd /decide/administration/frontend`
+- `npm install && npm run build`
+- abrir `http://localhost:8000/administration` en el navegador
+- hacer login con un superusuario
 
-`pip install wheel`
+#### Servidor de desarrollo de react
+Para el desarrollo de la aplicación react se puede hacer uso del modulo de construcción en caliente HMR:
 
-- Además, se ha usado la base de datos MongoDB desarrollada por el grupo decide-full-tortuga-4 en el proyecto. Por lo tanto, será indispensable la instalación de esta base de datos siguiendo las instrucciones de la documentación oficial para el SO Ubuntu.
+- `cd /decide/administration/frontend`
+- `npm install && npm run start`
 
-- Para instalar la base de datos de MongoDB hay que seguir el siguiente enlace que se encuentra en el README del proyecto: https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/.
+Los cambios podrán visualizarse en vivo lo que facilitará el desarrollo.
 
-- Clonaremos el repositorio remoto en nuestra máquina local con:
-
-`git clone https://github.com/Full-Tortuga/decide-full-tortuga.git`
-
-- Habrá que cambiar los ficheros de configuración local_settings.py y settings.py para el correcto funcionamiento del proyecto. Hay un ejemplo de local_settings.py llamado local_settings.example.py.
-
-- Una vez realizado lo anterior, y encendida la base de datos, es necesario instalar las dependencias del proyecto que están en el fichero requirements.txt.
-
-`pip install -r requirements.txt` 
-
-- Para poder desplegar el sistema en local (opción utilizada durante el desarrollo), tenemos que seguir todos los pasos anteriores y, además, los siguientes pasos:
-
-- Con la base de datos y el entorno virtual iniciados, realizamos las siguientes instrucciones:
-`python ./manage.py makemigrations`
-
-`python ./mange.py migrate`
-
-`python ./manage.py runserver`
-
-- Paralelamente se deberá acceder a la carpeta decide/administration e instalaremos Node mediante el siguiente comando:
-`npm install`
-
-- Una vez instalado se deberá arrancar mediante los siguiente comando:
-`npm run build`
-`npm start`
-
-- Accedemos a la URL que hemos configurado en local_setting y settings y podremos acceder al sistema, concretamente para visualizar lo desarrollado por nuestro equipo, deberá acceder a la dirección `localhost:XXXX/administration`.
-
-- También podemos desplegar el sistema mediante una imagen Docker, para ello dejaremos un documenta adjuntado para no saturar la Wiki.
 ## Ejercicio de propuesta de cambio
 Se nos presenta el siguiente cambio:
 
