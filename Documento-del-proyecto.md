@@ -122,15 +122,19 @@ La quinta y última vista, es la vista de gestión de votaciones donde una vez l
 
 No se ha requerido implementar ningún nuevo subsistema para los incrementos que se han realizado en este proyecto.
 
-### Cambios del proyecto
+### Cambios en el proyecto
 
 A continuación enumeraremos los cambios sustanciales efectuados en el proyecto
 
-    1. Rediseño del panel de administración: se ha rediseñado el panel de administración utilizando la tecnología de React y la librería de Mui, haciéndolo más agradable e intuitivo. 
-    2. Implementación de una API REST: también se ha implementado una API REST, donde se realizan las llamadas desde el frontend al backend para obtener, guardar, editar o eliminar los distintos objetos.
-    3. Rediseño en la ruta a seguir para crear una votación: se ha rediseñado y factorizado el método de creación, edición y eliminación de una votación, haciéndolo más sencillo e intuitivo, ya que con un par de clicks desde la vista "Home" podríamos realizar la operación.
-    4. Rediseño en la ruta a seguir para crear un usuario: se ha rediseñado y factorizado el método de creación, edición y eliminación de un usuario, haciéndolo más sencillo e intuitivo, ya que con un par de clicks desde la vista "Home" podríamos realizar la operación.
-    5. Implementación de un dashboard: se ha creado un dashboard donde podremos visualizar el estado de las operaciones que hemos ido realizando como administrador, desde los usuarios creados, los que son administradores y los que no; hasta el estado de las votaciones (comenzadas, paradas y recontadas), esto mejoraría considerablemente a la anterior forma de visualizar estos datos.
+1. Implementación de un nuevo panel de administración: se ha diseñado y desarrollado un nuevo panel de administración utilizando react y la librería de componentes Mui, haciéndo el proceso de gestión de usuario y votaciones más agradable e intuitivo. 
+- Rediseño de los procesos de gestión de una votación: se ha rediseñado el método de creación, edición y eliminación de una votación, haciéndolo más sencillo e intuitivo, ya que con un par de clicks desde la vista "Home" podríamos realizar la operación.
+- Rediseño de los procesos de gestión de un usuario: se ha rediseñado el método de creación, edición y eliminación de un usuario, haciéndolo más sencillo e intuitivo, ya que con un par de clicks desde la vista "Home" podríamos realizar la operación.
+- Implementación de un dashboard informativo: se ha diseñado e implementado un dashboard donde podremos visualizar el estado general de usuarios y votaciones. Se desde los usuarios activos, los que son administradores y los que no; y el estado de las votaciones (nuevas, en progreso y finalizadas).
+- Bulk operations: Se han facilitado tablas con elementos seleccionables para poder ejecutar acciones sobre los usuarios y votaciones de forma conjunta.
+2. Implementación de una API REST con django-rest-framework: para ofrecer servicio a la app react se ha implementado una API REST basada en controladores APIView. El frontend realiza las llamadas al backend para obtener, guardar, editar o eliminar usuarios y votaciones.
+- Implementación de operaciones de creación compuestas: se ofrecen endpoints que facilitan operaciones complejas con una única petición, como por ejemplo, la creación de una votación. Esto mejora la eficiencia y velocidad de la aplicación.
+- Se han adaptado las funcionalidades existentes a los requisitos de integración de la aplicación react.
+
 
 ## Visión global del proceso de desarrollo
 En esta sección vamos a detallar el proceso de desarrollo seguido y las herramientas que se han utilizado a lo largo de dicho proceso. Se va a detallar las herramientas utilizadas y cuáles son sus ventajas en comparación con otras y luego se va a tratar el propio proceso de desarrollo, desde la concepción del cambio en el proyecto hasta su puesta en producción, finalmente se va a poner un ejemplo de un cambio concreto que se podría realizar en este módulo.
