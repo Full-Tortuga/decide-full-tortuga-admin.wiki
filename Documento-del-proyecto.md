@@ -80,15 +80,29 @@ Nuestro trabajo se ha centrado en mejorar la parte de administración de votos d
 
 Para llevar a cabo el seguimiento y control del proyecto se ha usado la herramienta Github donde en el tablero Kanban se definían las tareas y se podía seguir el flujo de trabajo de cada tarea en 5 estados distintos: Backlog, To do, In progress, Review y Done. Estas tareas deben tener asignadas unas etiquetas que se definieron al principio del proyecto, también deben tener asignados uno o varios miembros del grupo de proyecto que se encargarían de realizar dicha tarea. Para las tareas que se encontraban en Review se realizaba una Pull Request que era comprobada por uno o varios miembros del grupo y se mergeaba a la rama develop. Para el desarrollo del código se ha utilizado la herramienta de Visual Studio Code. 
 
-Además, siguiendo la plantilla acordada para los commits, se acordaron diferentes tipo de commits que detallamos a continuación:
-
-- fix: un commit del tipo fix parchea un bug en el código
-- feat: un commmit del tipo feat introduce una nueva funcionalidad al código
-- wip: un commit del tipo wip significa que está todavía en proceso, ya que puede ser parte de una tarea o arreglo más grande
-- test: un commit del tipo tests introduce una nueva suite de tests o casos al código
-- ci: un commit de tipo ci es para añadir configuraciones o funcionalidades integradas
-- style: un commit de tipo style es para añadir estilos a alguna parte del frontend
-- refactor: un commit de tipo refactor es para refactorización de código
+En el trabajo del equipo se destaca:
+- Desarrollo de la API Rest
+    - Controladores para servir los recursos de decide mediante REST
+    - Serializers para parsear los datos a json y de json a objetos
+    - Validación en los serializers
+- Desarrollo del frontend
+    - Api calls
+    - Componentes de React custom
+    - Utilización de componentes de libreria
+    - Enrutado dinamico
+    - Elaboración de tipos para los objetos json tratados
+    - Formularios de user y voting
+- Integración
+    - Adaptación a cambios entrantes
+    - Corrección de errores asociados
+- Automatización CI/CD
+    - Despliegue automatico a Heroku de Develop y Main
+    - Comprobación de la construcción y el linting de la app react
+    - Comprobación del correcto funcionamiento de django y ejecución de tests
+    - Reportes de Codacy
+- Testing
+    - Elaboración de tests unitarios de vistas
+    - Elaboración de tests selenium
 
 ## Descripción del sistema
 En esta sección se describirá el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto.
