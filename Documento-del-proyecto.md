@@ -111,11 +111,20 @@ En esta sección se describirá el sistema desarrollado desde un punto de vista 
 ### Diseño del sistema
 #### Arquitectura
 El nuevo subsistema esta compuesto por:
+- Mongo DB (Djongo)
+   - Base de datos no relacional integrada con django
+- Modelos de decide
+   - Voting
+   - User
+   - Question
+   - Census
+   - ...
 - API REST basada en django-rest-framework
     - uso de los modelos base de django
     - servicios REST: se cubre la funcionalidad base de decide mediante controladores REST
 - React frontend
     - se comunica con el backend mediante http
+    - debe ser construido para que django pueda servirlo
 
 #### Usabilidad
 Se han desarrollado cinco pantallas o vistas por parte del equipo de trabajo. La primera vista, se corresponde con la página de logueo, donde si eres admin de la aplicación podrás loguearte, esta vista ha sido desarrollada mediante React y la librería de Mui. Esta vista es accesible desde el endpoint http://localhost:8000/administration. Esta vista también contiene los enlaces:
@@ -135,7 +144,7 @@ La quinta y última vista, es la vista de gestión de votaciones donde una vez l
 ### Subsistemas
 Se ha implementado un nuevo subsistema para la `administración` de decide. 
 
-El nuevo subsistema `administración` incluye:
+El nuevo subsistema `administration` incluye:
 - la API Rest en `views.py` y `serializers.py`
 - la aplicación React en la carpeta frontend
 - tests de vistas y tests selenium
