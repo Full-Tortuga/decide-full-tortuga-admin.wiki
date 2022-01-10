@@ -200,9 +200,9 @@ Principalmente se ha hecho uso de linux (Debian y Ubuntu) o WSL.
 Se ha utilizado VS Code en su versión 1.60 o superior para desarrollar el código. 
 
 ### Instalación
-Los pasos a seguir para poder instalar el sistema quedan indicados en el readme.
+Los pasos a seguir para poder instalar el sistema quedan indicados en el `Readme.md`.
 
-Se especifican los procesos de instalación de todas las nuevas funcionalidades implementadas por los distintos grupos.
+Se deben seguir los procesos de instalación de todas las nuevas funcionalidades implementadas por los distintos grupos.
 - Setup inicial de decide (ya existente)
 - Configuración de MongoDB
 - Configuración de LDAP
