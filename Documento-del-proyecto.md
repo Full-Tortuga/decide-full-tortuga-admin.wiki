@@ -93,8 +93,9 @@ En el trabajo del equipo se destaca:
     - Elaboración de tipos para los objetos json tratados
     - Formularios de user y voting
 - Integración
+    - Integración entre django y react sirviendo el build de react como un django template
     - Adaptación a cambios entrantes
-    - Corrección de errores asociados
+    - Corrección de errores asociados en configuraciones
 - Automatización CI/CD
     - Despliegue automatico a Heroku de Develop y Main
     - Comprobación de la construcción y el linting de la app react
