@@ -25,7 +25,7 @@
 - [Diario del equipo](https://github.com/Full-Tortuga/decide-full-tortuga-admin/wiki/Diario-del-equipo)
 
 # Documentación
-## Indicadores del proyecto
+## Contribuidores
 | Miembro |	Horas |		Commits | 	Loc | 	Tests | Issues | Incremento |
 | --- | --- |--- |--- |--- |--- | --- |
 | Alonso Martín, Fernando        |	10 | XX| XX | 6 | 11 | Ha implementado junto con sus compañeros José Montiel y Fernando Rabasco, el frontend de las vistas de Usuarios y Votaciones, además junto con Feranando Rabasco y Beatriz Álvarez se han encargado de la redacción de los documentos a entregar (Wiki). También ha realizado tests de Selenium para los Usuarios y las Votaciones de la aplicación |
