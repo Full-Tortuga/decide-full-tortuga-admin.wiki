@@ -119,8 +119,17 @@ La cuarta vista, es la vista de gestión de usuarios donde una vez logueados com
 La quinta y última vista, es la vista de gestión de votaciones donde una vez logueados como administrador podremos acceder, aquí el admin podrá realizar todo tipo de operaciones CRUD con las votaciones, desde crear nuevos votaciones hasta editarlos, eliminarlos e incluso iniciar, parar y empezar el conteo de una votación. Esta vista ha sido desarrollada utilizando el framework de React junto con la librería de Mui.
 
 ### Subsistemas
+Se ha implementado un nuevo subsistema para la `administración` de decide. 
 
-No se ha requerido implementar ningún nuevo subsistema para los incrementos que se han realizado en este proyecto.
+El nuevo subsistema `administración` incluye:
+- la API Rest en `views.py` y `serializers.py`
+- la aplicación React en la carpeta frontend
+- tests de vistas y tests selenium
+
+Además se observan las modifiaciones correspondientes al resto de grupos en los modulos:
+- authentication
+- almacenamiento
+- visualizer
 
 ### Cambios en el proyecto
 
