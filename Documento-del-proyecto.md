@@ -36,10 +36,39 @@
 | Rabasco Ledesma, Fernando      |	10 | XX| XX | XX | 7 | XX |
 | TOTAL                          |	10 | XX| XX | 51 | 51 | XX |
 
-## Integración con otros equipos 
-- [decide-full-tortuga-2](https://github.com/Full-Tortuga/decide-full-tortuga-visualizacion): el grupo 2 se encargó del módulo de visualización y además se encargó de la creación de nuevos tipos de votaciones (de preferencia, binarias, etc.). Estos cambios no han sido integrados en nuestro proyecto. 
-- [decide-full-tortuga-3](https://github.com/Full-Tortuga/decide-full-tortuga-autenticacion): el grupo 3 decidió cambiar el método de registro de los usuarios, con un registro LDAP debido a la facilidad y seguridad de dicha implementación. Se ha incluido en nuestro repositorio pero no se ha integrado, habiéndose realizado incluso una incidencia.
-- [decide-full-tortuga-4](https://github.com/Full-Tortuga/decide-full-tortuga-almacenamiento): el grupo 4 decidió cambiar la base de datos de Decide a MongoDB, por ello para lograr una mejor cohesión entre los trabajos decidimos integrar dicho cambio, esto se puede encontrar en los ficheros principales de nuestro repositorio donde vemos que hemos incluido MongoDB, además de en el backend de la aplicación donde realizamos todo tipo de operaciones CRUD con la nueva base de datos MongoDB.
+## Integración
+Todos los cambios de otros grupos han sido integrados, tanto en el repo general como en el nuesto.
+
+Sin embargo, hay ciertas "funcionalidades de integración" que podrían haber sido también incluidas si los grupos que las han desarrollado las hubieran comunicado. 
+
+### Visualizer
+- [decide-full-tortuga-visualizer (2)](https://github.com/Full-Tortuga/decide-full-tortuga-visualizacion): 
+
+El grupo 2 se encargó del módulo de visualización, mejorando la interfaz de visualización de forma genérica. Estos cambios han sido integrados en nuestro proyecto y se han añadido enlaces directos desde las votaciones gestionadas en administración al modulo de visualización (y al de voto, booth).
+
+Además, de forma inesperada el grupo de visualización realizó modificaciones de modelo en las votaciones añadiendo diferentes nuevos tipos de votaciones.
+
+#### incidencia
+Inposibilidad de añadir la gestión de los nuevos tipos de votaciones puesto que no han comunicado dichos cambios en ningún momento y se entendía que el ambito del incremento estaba limitado a la visualización de votaciones.
+
+### Autenticación
+- [decide-full-tortuga-3](https://github.com/Full-Tortuga/decide-full-tortuga-autenticacion): 
+
+El grupo 3 decidió cambiar el método de registro y autenticación de usuarios. con un registro LDAP debido a la facilidad y seguridad de dicha implementación. Todo el código y funcionalidad añadida se ha incluido en nuestro repositorio.
+
+#### incidencia
+Repetición de funcionalidad con el grupo de autenticación. 
+
+Su implementación no es integrable de forma directa con nuestro control de sesiones, debido a que hacemos uso del auth_token de django. Sin embargo ambas funcionalidades conviven y difieren en casos concretos. 
+
+Nuestro login/logut es único para administración y hace uso de cookies para controlar la sesión mientras que el auth del modulo de autenticación es genérico. (más info aquí)
+
+### Almacenamiento
+- [decide-full-tortuga-4](https://github.com/Full-Tortuga/decide-full-tortuga-almacenamiento): 
+
+El grupo 4 decidió cambiar la base de datos de Decide a MongoDB, por ello para lograr una mejor cohesión entre los trabajos decidimos integrar dicho cambio lo antes posible. Esto puede apreciarse en los ficheros de configuración, donde se especifica el uso de MongoDB, además de en el backend de la aplicación donde realizamos todo tipo de operaciones CRUD con la nueva base de datos MongoDB.
+
+El principal peso de integración ha sido la adaptación a los nuevos errores que mongoDB ha ocasionado y la resolución de los mismos para asegurar un correcto funcionamiento de nuestra funcionalidad, despliegue y automatización de procesos. 
 
 ## Resumen ejecutivo
 Nuestro trabajo se ha centrado en mejorar la parte de administración de votos del sistema de votación creado en Decide, hemos mejorado este sistema de la siguiente forma:
