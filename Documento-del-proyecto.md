@@ -181,7 +181,7 @@ Una vez finalizado los cambios de la nueva funcionalidad descrita, pasaríamos l
 
 Para finalizar tras aceptarse la pull request los cambios se mergearian a develop y la tarea se encontraría finalizada pasando a la columna Done en el tablero y cerrando la issue posteriormente.
 #### Incidencias
-En el caso de que un miembro del equipo detecte un bug en la aplicación se creara una issue siguiendo la plantilla de incidencias y se seguirá el ciclo descrito a continuación:
+En el caso de que un miembro del equipo detecte un bug en la aplicación se creara una issue siguiendo la plantilla de incidencias y se seguirá lo descrito a continuación según el tipo de incidencia:
 
 | Incidencia | Resolución |
 | --- | --- |
