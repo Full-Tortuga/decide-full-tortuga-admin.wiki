@@ -161,7 +161,9 @@ En github se realizan code-reviews y se solicitan cambios o se notifican defecto
 #### Desarrollo
 La elección de las herramientas adecuadas es fundamental, ya que estas son el núcleo del proceso de desarrollo, el uso de unas u otras herramientas va a determinar qué protocolos se van a seguir para la gestión de cambios, así como para la gestión de incidencias y la gestión de código fuente.
 
-Para el desarrollo de código se ha utilizado Visual Studio Code IDE (VS Code). La motivación para el uso de esta herramienta es que VS Code es uno de los entornos de desarrollo integrado más utilizado en la actualidad.
+Para el desarrollo de código en el frontend se ha utilizado Visual Studio Code IDE (VS Code). La motivación para el uso de esta herramienta es que VS Code es uno de los entornos de desarrollo integrado más utilizado en la actualidad y versátil permitiendo escribir tanto código python como código javascript.
+
+Ademas también para el desarrollo de código python en el backend se ha utilizado el ide de python, pycharm. Su uso se encuentra justificado por la multitud de herramientas que cuenta para el desarrollo de código python, debug intuitivo, asistente inteligente etc.
 
 En nuestro caso el proyecto decide consta principalmente de código Python, para el backend y para la parte del frontend se utiliza principalmente JavaScript y TypeScript, y librerías de frontend como React junto a JSX que añade el lenguaje de marcado integrado en el código.
 
