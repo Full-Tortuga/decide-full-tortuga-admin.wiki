@@ -174,7 +174,7 @@ En esta sección vamos a detallar el proceso de desarrollo seguido y las herrami
 ### Herramientas utilizadas en el desarrollo
 
 #### Comunicaciones 
-En cuanto a la comunicación del grupo, se han utilizado tres medios de comunicación: Whatsapp, Discord y las PR e issues de githu. 
+En cuanto a la comunicación del grupo, se han utilizado tres medios de comunicación: Whatsapp, Discord y las PR e issues de github. 
 
 En Whatsapp normalmente se acordaban las horas para las reuniones grupales y se avisaba de que se habían terminado funcionalidades o preguntar dudas.
 
